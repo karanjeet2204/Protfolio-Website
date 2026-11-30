@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en" data-palette="coral">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aarav Mehta — MBA Portfolio | Strategy, Brand &amp; Growth</title>
+  <meta
+    name="description"
+    content="Portfolio of Aarav Mehta, MBA Candidate specializing in brand strategy, corporate growth, and product management."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Minimal Transparent Top Header -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Aarav Mehta Home">
+        <span class="brand-script">Akshit Rangra</span>
+        <span class="brand-sub">MBA ’27 · STRATEGY</span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#case-studies" class="nav-link">Case Studies</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#about" class="nav-link">Profile</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="palette-dots" role="group" aria-label="Gradient theme mood">
+          <button type="button" class="palette-dot active" data-set-palette="coral" title="Coral Rose theme" aria-label="Coral Rose theme"></button>
+          <button type="button" class="palette-dot" data-set-palette="cobalt" title="Electric Cobalt theme" aria-label="Electric Cobalt theme"></button>
+          <button type="button" class="palette-dot" data-set-palette="plum" title="Velvet Plum theme" aria-label="Velvet Plum theme"></button>
+        </div>
+
+        <button type="button" class="header-pill-btn" id="open-resume-btn">
+          Resume
+        </button>
+
+        <a href="#contact" class="icon-link" aria-label="LinkedIn / Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path>
+            <rect x="2" y="9" width="4" height="12"></rect>
+            <circle cx="4" cy="4" r="2"></circle>
+          </svg>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Full-Bleed Gradient Showcase Hero (Inspired by Lookbook Layout) -->
+    <section class="hero-showcase" aria-label="Featured MBA Pillars">
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-stage-wrap">
+        <p class="hero-top-tag">
+          MBA CANDIDATE ’27 · BRAND, PRODUCT &amp; CORPORATE STRATEGY
+        </p>
+
+        <!-- Interactive Floating Triad + Giant Overlapping Wordmark -->
+        <div class="showcase-stage" id="showcase-stage">
+          <!-- Left Flanking Floating Item -->
+          <button
+            type="button"
+            class="float-item float-side float-left"
+            id="stage-left-btn"
+            aria-label="Switch showcase to Finance & Valuation"
+          >
+            <div class="float-object obj-finance">
+              <div class="obj-badge">M&amp;A · LBO</div>
+              <div class="obj-figure">21.4%</div>
+              <div class="obj-caption">Target IRR</div>
+            </div>
+            <div class="floor-shadow floor-shadow-sm" aria-hidden="true"></div>
+          </button>
+
+          <!-- Center Hero Floating Object + Giant Overlapping Word -->
+          <div class="float-center-wrap">
+            <div class="float-item float-center" id="stage-center-obj">
+              <div class="centerpiece-orb" id="centerpiece-visual">
+                <!-- Dynamic SVG / Glassmorphic MBA Artifact rendered here -->
+              </div>
+              <h1 class="hero-giant-word" id="hero-giant-word">strategy</h1>
+            </div>
+            <div class="floor-shadow floor-shadow-lg" aria-hidden="true"></div>
+          </div>
+
+          <!-- Right Flanking Floating Item -->
+          <button
+            type="button"
+            class="float-item float-side float-right"
+            id="stage-right-btn"
+            aria-label="Switch showcase to Product Growth"
+          >
+            <div class="float-object obj-product">
+              <div class="obj-badge">GTM · SaaS</div>
+              <div class="obj-figure">+$9.4M</div>
+              <div class="obj-caption">Net ARR Lift</div>
+            </div>
+            <div class="floor-shadow floor-shadow-sm" aria-hidden="true"></div>
+          </button>
+        </div>
+
+        <div class="hero-caption-bar">
+          <p class="hero-caption-text" id="hero-caption-text">
+            Bridging consumer insight, financial rigor, and bold commercial execution — 4.5+ years driving $18M+ pipeline impact.
+          </p>
+          <div class="hero-stage-actions">
+            <a href="#case-studies" class="btn-glass">Explore Case Studies</a>
+            <button type="button" class="btn-glass-ghost copy-email-btn" data-email="aarav.mehta.mba@example.com">
+              Copy Email
+            </button>
+          </div>
+        </div>
+
+        <div class="stage-dots" role="tablist" aria-label="Hero showcase slides">
+          <button type="button" class="stage-dot active" data-slide-index="0" aria-label="Strategy pillar"></button>
+          <button type="button" class="stage-dot" data-slide-index="1" aria-label="Finance pillar"></button>
+          <button type="button" class="stage-dot" data-slide-index="2" aria-label="Product pillar"></button>
+        </div>
+      </div>
+
+      <a href="#case-studies" class="scroll-down-indicator" aria-label="Scroll to case studies">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M12 4v15M6 13l6 6 6-6"></path>
+        </svg>
+      </a>
+    </section>
+
+    <!-- Impact Strip -->
+    <section class="metrics-ribbon">
+      <div class="container metrics-ribbon-grid">
+        <div class="ribbon-stat" data-reveal>
+          <span class="ribbon-num" data-count="18" data-prefix="$" data-suffix="M+">$18M+</span>
+          <span class="ribbon-label">ARR Pipeline Influenced</span>
+        </div>
+        <div class="ribbon-stat" data-reveal>
+          <span class="ribbon-num" data-count="320" data-suffix=" bps">320 bps</span>
+          <span class="ribbon-label">Gross Margin Expansion</span>
+        </div>
+        <div class="ribbon-stat" data-reveal>
+          <span class="ribbon-num" data-count="3.91" data-decimals="2">3.91</span>
+          <span class="ribbon-label">MBA GPA · Dean’s Scholar</span>
+        </div>
+        <div class="ribbon-stat" data-reveal>
+          <span class="ribbon-num" data-count="4.5" data-decimals="1" data-suffix=" yrs">4.5 yrs</span>
+          <span class="ribbon-label">Strategy &amp; Ops Experience</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Studies Showcase -->
+    <section class="section" id="case-studies">
+      <div class="container">
+        <div class="section-head-row" data-reveal>
+          <div>
+            <span class="section-kicker">01 / Selected Case Studies</span>
+            <h2 class="section-title">Work that moves the P&amp;L.</h2>
+          </div>
+
+          <div class="filter-pills" role="tablist" aria-label="Filter case studies">
+            <button type="button" class="pill-btn active" data-case-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="pill-btn" data-case-filter="strategy" role="tab" aria-selected="false">Strategy</button>
+            <button type="button" class="pill-btn" data-case-filter="finance" role="tab" aria-selected="false">Finance</button>
+            <button type="button" class="pill-btn" data-case-filter="product" role="tab" aria-selected="false">Product</button>
+          </div>
+        </div>
+
+        <div class="cases-grid" id="cases-grid">
+          <article class="case-card" data-category="strategy" data-reveal>
+            <div class="case-visual grad-card-1">
+              <span class="case-visual-tag">Strategy · Pricing</span>
+              <span class="case-visual-word">pricing</span>
+            </div>
+            <div class="case-content">
+              <div class="case-meta-row">
+                <span>Enterprise SaaS</span>
+                <strong>+$9.4M Net ARR</strong>
+              </div>
+              <h3>Hybrid Usage-Based Pricing Transformation</h3>
+              <p>
+                Re-architected legacy seat licenses into a value-aligned hybrid model across 1,400+ accounts, lifting NDR from 108% to 117%.
+              </p>
+              <button type="button" class="case-open-btn" data-open-case="saas-pricing">
+                Open Case Brief →
+              </button>
+            </div>
+          </article>
+
+          <article class="case-card" data-category="finance" data-reveal>
+            <div class="case-visual grad-card-2">
+              <span class="case-visual-tag">M&amp;A · Valuation</span>
+              <span class="case-visual-word">buyout</span>
+            </div>
+            <div class="case-content">
+              <div class="case-meta-row">
+                <span>Mid-Market Logistics</span>
+                <strong>21.4% Est. IRR</strong>
+              </div>
+              <h3>Buy-Side LBO &amp; Synergy Valuation Model</h3>
+              <p>
+                Built a dynamic 3-statement and LBO model for a $115M cold-chain logistics platform acquisition with fuel and covenant sensitivities.
+              </p>
+              <button type="button" class="case-open-btn" data-open-case="ma-valuation">
+                Open Case Brief →
+              </button>
+            </div>
+          </article>
+
+          <article class="case-card" data-category="product" data-reveal>
+            <div class="case-visual grad-card-3">
+              <span class="case-visual-tag">Product · Growth</span>
+              <span class="case-visual-word">funnel</span>
+            </div>
+            <div class="case-content">
+              <div class="case-meta-row">
+                <span>Fintech Onboarding</span>
+                <strong>+28% Activation</strong>
+              </div>
+              <h3>AI-Assisted Merchant Onboarding Redesign</h3>
+              <p>
+                Diagnosed 44% KYC drop-off and led Product + Risk sprints cutting time-to-first-transaction from 5 days to 14 hours.
+              </p>
+              <button type="button" class="case-open-btn" data-open-case="fintech-onboarding">
+                Open Case Brief →
+              </button>
+            </div>
+          </article>
+
+          <article class="case-card" data-category="strategy" data-reveal>
+            <div class="case-visual grad-card-4">
+              <span class="case-visual-tag">Market Entry · Case Comp</span>
+              <span class="case-visual-word">asean</span>
+            </div>
+            <div class="case-content">
+              <div class="case-meta-row">
+                <span>Energy Transition</span>
+                <strong>1st / 36 Teams</strong>
+              </div>
+              <h3>ASEAN Decarbonization Grid Storage Entry</h3>
+              <p>
+                National MBA Case Competition winner designing a capital-gated JV market entry strategy across Singapore and Vietnam.
+              </p>
+              <button type="button" class="case-open-btn" data-open-case="market-entry">
+                Open Case Brief →
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section section-tinted" id="experience">
+      <div class="container">
+        <div class="section-head-row" data-reveal>
+          <div>
+            <span class="section-kicker">02 / Experience</span>
+            <h2 class="section-title">From analytics to the boardroom.</h2>
+          </div>
+          <div class="filter-pills" role="tablist" aria-label="Filter experience">
+            <button type="button" class="pill-btn active" data-exp-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="pill-btn" data-exp-filter="mba" role="tab" aria-selected="false">MBA Advisory</button>
+            <button type="button" class="pill-btn" data-exp-filter="pre-mba" role="tab" aria-selected="false">Pre-MBA</button>
+          </div>
+        </div>
+
+        <div class="exp-stack" id="experience-list">
+          <article class="exp-card" data-exp-type="mba" data-reveal>
+            <div class="exp-left">
+              <span class="exp-date">Sep 2026 – Present</span>
+              <span class="exp-badge">MBA Advisory</span>
+            </div>
+            <div class="exp-right">
+              <div class="exp-title-row">
+                <div>
+                  <h3>Graduate Strategy Fellow</h3>
+                  <p class="exp-org">VentureForge Growth Fund · Chicago, IL</p>
+                </div>
+                <span class="exp-highlight">6 Diligence Sprints</span>
+              </div>
+              <ul>
+                <li>Executed commercial and unit-economics due diligence across Series A/B B2B SaaS and climate-tech deals ($15M–$40M checks).</li>
+                <li>Modeled cohort net dollar retention in Python &amp; Excel, identifying a 14% churn exposure prior to term-sheet issuance.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="exp-card" data-exp-type="pre-mba" data-reveal>
+            <div class="exp-left">
+              <span class="exp-date">Mar 2024 – Jul 2026</span>
+              <span class="exp-badge">Pre-MBA</span>
+            </div>
+            <div class="exp-right">
+              <div class="exp-title-row">
+                <div>
+                  <h3>Senior Associate, Corporate Strategy &amp; Pricing</h3>
+                  <p class="exp-org">Veridian Cloud Systems ($240M ARR) · New York, NY</p>
+                </div>
+                <span class="exp-highlight">+$9.4M Net ARR</span>
+              </div>
+              <ul>
+                <li>Led enterprise pricing &amp; packaging overhaul across 1,400+ accounts, expanding net dollar retention from 108% to 117%.</li>
+                <li>Built 3-year strategic operating plan with the CFO and evaluated two tuck-in acquisitions ($35M and $60M EV).</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="exp-card" data-exp-type="pre-mba" data-reveal>
+            <div class="exp-left">
+              <span class="exp-date">Jul 2022 – Feb 2024</span>
+              <span class="exp-badge">Pre-MBA</span>
+            </div>
+            <div class="exp-right">
+              <div class="exp-title-row">
+                <div>
+                  <h3>Business Operations &amp; Analytics Associate</h3>
+                  <p class="exp-org">PayPulse Financial Technologies · Chicago, IL</p>
+                </div>
+                <span class="exp-highlight">320 bps Margin Gain</span>
+              </div>
+              <ul>
+                <li>Renegotiated payment routing across 18 banking partners, delivering $2.1M annual cost savings (+320 bps gross margin).</li>
+                <li>Launched SMB cross-sell pilot generating $4.2M in incremental first-year revenue across 3,800 merchants.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Profile, Leadership & Toolkit -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="profile-bento">
+          <article class="bento-card bento-narrative" data-reveal>
+            <span class="section-kicker">03 / Profile &amp; Education</span>
+            <h2 class="section-title">Analytical depth meets creative brand instinct.</h2>
+            <p>
+              I pursued an MBA to pair hands-on SaaS pricing and fintech operations with institutional
+              M&amp;A strategy, consumer positioning, and capital allocation. Whether building an LBO
+              sensitivity table or crafting a go-to-market narrative, I focus on clarity and speed.
+            </p>
+            <div class="edu-pills">
+              <div class="edu-box">
+                <strong>MBA, Class of 2027</strong>
+                <span>Northbridge School of Management · GPA 3.91 · Dean’s Scholar</span>
+              </div>
+              <div class="edu-box">
+                <strong>B.S. Economics &amp; Data Science</strong>
+                <span>University of Illinois · Magna Cum Laude · GPA 3.86</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card bento-leadership" data-reveal>
+            <span class="section-kicker">Campus Leadership</span>
+            <ul class="club-list">
+              <li>
+                <strong>VP of Case Prep · Consulting Association</strong>
+                <span>Co-designed 10-week case curriculum and coached 95 first-year MBAs.</span>
+              </li>
+              <li>
+                <strong>Portfolio Manager · Student Growth Fund</strong>
+                <span>Lead tech &amp; fintech coverage inside a $1.8M student-managed sleeve.</span>
+              </li>
+              <li>
+                <strong>Pro-Bono Lead · Small Business Clinic</strong>
+                <span>Unlocked $380K annual operating runway for a regional health non-profit.</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="bento-card bento-toolkit" data-reveal>
+            <span class="section-kicker">Analytical Stack</span>
+            <div class="toolkit-chips">
+              <span>DCF &amp; LBO Modeling</span>
+              <span>Pricing Architecture</span>
+              <span>TAM / SAM Sizing</span>
+              <span>M&amp;A Diligence</span>
+              <span>SQL &amp; Python</span>
+              <span>Excel / VBA</span>
+              <span>Tableau &amp; Looker</span>
+              <span>Figma &amp; Product Ops</span>
+            </div>
+          </article>
+
+          <article class="bento-card bento-insights" data-reveal>
+            <span class="section-kicker">Short Memos</span>
+            <div class="memo-links">
+              <button type="button" class="memo-btn" data-open-insight="agentic-pricing">
+                <span>Why Seat-Based Pricing Breaks with AI Agents</span>
+                <span>→</span>
+              </button>
+              <button type="button" class="memo-btn" data-open-insight="ai-margins">
+                <span>AI Gross Margins: Inference vs. Pricing Power</span>
+                <span>→</span>
+              </button>
+              <button type="button" class="memo-btn" data-open-insight="pmi-gtm">
+                <span>The First 90 Days of Post-Merger GTM</span>
+                <span>→</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vibrant Gradient Contact Banner -->
+    <section class="contact-banner" id="contact">
+      <div class="container contact-banner-grid">
+        <div class="contact-copy" data-reveal>
+          <span class="contact-kicker">04 / Let’s Connect</span>
+          <h2>Open for Summer 2027 Strategy, Product &amp; Consulting roles.</h2>
+          <p>
+            Reach out for coffee chats, case collaborations, or recruiting conversations. Happy to share full financial models or case decks on request.
+          </p>
+          <div class="contact-quick">
+            <a href="mailto:aarav.mehta.mba@example.com">aarav.mehta.mba@example.com</a>
+            <button type="button" class="btn-glass-ghost copy-email-btn" data-email="aarav.mehta.mba@example.com">
+              Copy Email
+            </button>
+          </div>
+        </div>
+
+        <form class="contact-card" id="contact-form" novalidate data-reveal>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="sender-name">Name</label>
+              <input type="text" id="sender-name" name="name" placeholder="Jordan Taylor" required />
+              <span class="field-error" id="error-name"></span>
+            </div>
+            <div class="form-group">
+              <label for="sender-email">Email</label>
+              <input type="email" id="sender-email" name="email" placeholder="jordan@firm.com" required />
+              <span class="field-error" id="error-email"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="inquiry-topic">Topic</label>
+            <select id="inquiry-topic" name="topic">
+              <option value="Internship / Full-Time Recruiting">Internship / Full-Time Recruiting</option>
+              <option value="Coffee Chat">Coffee Chat</option>
+              <option value="Advisory / Case Project">Advisory / Case Project</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="sender-message">Message</label>
+            <textarea id="sender-message" name="message" rows="3" placeholder="Tell me about the role or conversation..." required></textarea>
+            <span class="field-error" id="error-message"></span>
+          </div>
+          <button type="submit" class="btn-submit">Send Message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year">2026</span> Aarav Mehta · MBA Candidate Portfolio</p>
+      <div class="footer-links">
+        <a href="#top">Back to top</a>
+        <button type="button" class="footer-link-btn" id="footer-resume-btn">Print / View Resume</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study / Memo Modal -->
+  <div class="modal-backdrop" id="detail-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker" id="modal-kicker">Case Study</span>
+          <h2 id="modal-title">Title</h2>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Resume Preview Modal -->
+  <div class="modal-backdrop" id="resume-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+    <div class="modal-dialog modal-dialog-lg">
+      <div class="modal-header no-print">
+        <div>
+          <span class="modal-kicker">One-Page Executive CV</span>
+          <h2 id="resume-modal-title">Aarav Mehta — Resume</h2>
+        </div>
+        <div class="modal-header-actions">
+          <button type="button" class="btn-print" id="print-resume-btn">Print / Save PDF</button>
+          <button type="button" class="modal-close" id="resume-modal-close" aria-label="Close resume modal">✕</button>
+        </div>
+      </div>
+
+      <div class="resume-sheet" id="resume-sheet">
+        <div class="resume-head">
+          <div>
+            <h3>AARAV MEHTA</h3>
+            <p>Chicago, IL · aarav.mehta.mba@example.com · linkedin.com/in/aaravmehta-mba</p>
+          </div>
+          <span class="resume-track">MBA Candidate ’27</span>
+        </div>
+
+        <div class="resume-section">
+          <h4>EDUCATION</h4>
+          <div class="resume-row">
+            <strong>Northbridge School of Management</strong>
+            <span>2025 – 2027</span>
+          </div>
+          <p class="resume-sub">Master of Business Administration (Strategy &amp; Finance) · GPA 3.91/4.00 · Dean’s Merit Scholar · VP Case Prep</p>
+          <div class="resume-row">
+            <strong>University of Illinois</strong>
+            <span>2018 – 2022</span>
+          </div>
+          <p class="resume-sub">B.S. in Economics &amp; Data Science, Magna Cum Laude · GPA 3.86/4.00</p>
+        </div>
+
+        <div class="resume-section">
+          <h4>EXPERIENCE</h4>
+          <div class="resume-row">
+            <strong>VentureForge Growth Fund — Graduate Strategy Fellow</strong>
+            <span>Sep 2026 – Present</span>
+          </div>
+          <ul>
+            <li>Executed commercial &amp; unit-economics diligence across 6 Series A/B B2B SaaS deals ($15M–$40M check sizes).</li>
+            <li>Built cohort NDR benchmarks in Python &amp; Excel, surfacing a 14% churn exposure prior to term-sheet issuance.</li>
+          </ul>
+
+          <div class="resume-row">
+            <strong>Veridian Cloud Systems — Senior Associate, Corporate Strategy &amp; Pricing</strong>
+            <span>Mar 2024 – Jul 2026</span>
+          </div>
+          <ul>
+            <li>Led enterprise tier repackaging and usage-based pricing rollout across 1,400+ accounts (+$9.4M net ARR, NDR 108% → 117%).</li>
+            <li>Partnered with CFO on 3-year operating model and M&amp;A evaluation for two tuck-in targets ($35M and $60M EV).</li>
+          </ul>
+
+          <div class="resume-row">
+            <strong>PayPulse Financial Technologies — Business Operations &amp; Analytics Associate</strong>
+            <span>Jul 2022 – Feb 2024</span>
+          </div>
+          <ul>
+            <li>Renegotiated payment routing across 18 banking partners, delivering $2.1M annual savings (+320 bps gross margin).</li>
+            <li>Launched SMB cross-sell pilot generating $4.2M incremental first-year revenue; automated C-suite KPI reporting.</li>
+          </ul>
+        </div>
+
+        <div class="resume-section">
+          <h4>SKILLS &amp; INTERESTS</h4>
+          <p class="resume-sub"><strong>Strategy &amp; Finance:</strong> DCF, LBO, M&amp;A Diligence, Pricing Architecture, Market Sizing · <strong>Tools:</strong> Excel/VBA, SQL, Python, Tableau, Figma</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
