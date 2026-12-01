@@ -6,18 +6,18 @@
   // ---------------------------------------------------------------------------
   const HERO_SLIDES = [
     {
-      word: "strategy",
+      word: "branding",
       caption:
-        "Bridging consumer insight, financial rigor, and bold commercial execution — 4.5+ years driving $18M+ pipeline impact.",
-      left: { badge: "M&A · LBO", figure: "21.4%", caption: "Target IRR", targetIndex: 1 },
-      right: { badge: "GTM · SaaS", figure: "+$9.4M", caption: "Net ARR Lift", targetIndex: 2 },
+        "Currently pursuing MBA (Class of 2028 · Term 1, Module 2) — launched REVA Kurtis & More (₹20,225 revenue across 45 UPI orders) alongside 12 verified AI & strategy credentials.",
+      left: { badge: "MKTM503 · REVA", figure: "₹20,225", caption: "101.1% Target", targetIndex: 1 },
+      right: { badge: "EY & HACKATHON", figure: "12", caption: "Verified Certs", targetIndex: 2 },
       svg: `
         <svg viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <linearGradient id="orbGrad1" x1="40" y1="30" x2="280" y2="290" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#3B1230"/>
-              <stop offset="0.52" stop-color="#89204F"/>
-              <stop offset="1" stop-color="#F29F9B"/>
+              <stop stop-color="#4A2C2A"/>
+              <stop offset="0.52" stop-color="#9A3B5E"/>
+              <stop offset="1" stop-color="#F2DCD2"/>
             </linearGradient>
             <linearGradient id="ringGrad1" x1="60" y1="60" x2="260" y2="260" gradientUnits="userSpaceOnUse">
               <stop stop-color="#FFFFFF" stop-opacity="0.9"/>
@@ -36,11 +36,11 @@
       `
     },
     {
-      word: "venture",
+      word: "ai fluency",
       caption:
-        "Institutional buy-side diligence, 3-statement LBO modeling, and unit-economics stress testing across SaaS & logistics.",
-      left: { badge: "GROWTH", figure: "320 bps", caption: "Margin Gain", targetIndex: 2 },
-      right: { badge: "STRATEGY", figure: "1st / 36", caption: "National Case", targetIndex: 0 },
+        "22 hours of verified Ernst & Young Associates LLP (EY) eLearning spanning Agentic AI, AI in Spreadsheets, Design Thinking, and Responsible AI.",
+      left: { badge: "EY PROGRAMS", figure: "11", caption: "22 Learning Hrs", targetIndex: 2 },
+      right: { badge: "REVA ORDERS", figure: "45", caption: "100% UPI Sales", targetIndex: 0 },
       svg: `
         <svg viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
@@ -60,11 +60,11 @@
       `
     },
     {
-      word: "product",
+      word: "prompting",
       caption:
-        "Turning funnel telemetry and willingness-to-pay research into pricing tiers and onboarding flows that compound NDR.",
-      left: { badge: "STRATEGY", figure: "117%", caption: "Net Retention", targetIndex: 0 },
-      right: { badge: "FINANCE", figure: "$115M", caption: "Deal Model", targetIndex: 1 },
+        "PROMPT-A-THON 2026 hackathon participant & Marketing Management (MKTM503) builder combining campus consumer insights with digital execution.",
+      left: { badge: "REVA", figure: "56", caption: "Kurtis Sold", targetIndex: 0 },
+      right: { badge: "CLASS OF", figure: "2028", caption: "Term 1 · Mod 2", targetIndex: 1 },
       svg: `
         <svg viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
@@ -85,125 +85,271 @@
   ];
 
   // ---------------------------------------------------------------------------
-  // Case Study & Insights Content Store
+  // Projects & Certificates Store
   // ---------------------------------------------------------------------------
-  const CASE_STUDIES = {
-    "saas-pricing": {
-      kicker: "Corporate Strategy · Pricing Transformation",
-      title: "Hybrid Usage-Based Pricing Transformation for Enterprise SaaS",
+  const PROJECTS = {
+    "reva-brand": {
+      kicker: "MKTM503 · Marketing Management — I · Section Q1P2647",
+      title: "Brand the Unbranded: REVA — Kurtis & More",
       kpis: [
-        { value: "+$9.4M", label: "Incremental Net ARR" },
-        { value: "108% → 117%", label: "Net Dollar Retention" },
-        { value: "< 1.8%", label: "Pricing-Related Churn" }
+        { value: "₹20,225", label: "Total Revenue (101.1% Target)" },
+        { value: "45 / 56", label: "Paid UPI Orders / Kurtis Sold" },
+        { value: "₹20,025", label: "Profit (₹200 Recorded Cost)" }
       ],
-      situation:
-        "Veridian Cloud Systems relied on legacy seat-based pricing that penalized customer automation and left high-consumption enterprise accounts under-monetized by up to 35%.",
-      approach: [
-        "Ran Van Westendorp and conjoint willingness-to-pay surveys across 140 enterprise buyers and champions.",
-        "Segmented 1,400+ accounts by compute intensity and workflow adoption to isolate expansion elasticity.",
-        "Designed a 3-tier platform base plus metered API consumption blocks, paired with AE commission guardrails."
+      overview:
+        "Continuous Assessment project (Reg. No. 12610877, Peer Rating 9/10) transforming unbranded daily-wear printed and embroidered short kurtis into a trusted campus-native brand — REVA ('Simple. Stylish. You.') — across ~8 weeks with teammates Ojaswani Singh, Mayank Singh, and Bharti Banbotra.",
+      deliverables: [
+        "STP Strategy: Targeted 18–24 hostel and day-scholar university students on pocket-money budgets (₹300–₹500 UPI purchases) via face-to-face hostel outreach and peer influence.",
+        "Competitor Benchmarking: Positioned REVA between low-trust local unbranded pieces (₹150–₹300), online marketplaces (₹500–₹900, slow returns), and premium ethnic brands (₹1,500+).",
+        "Brand Identity & Packaging: Created a custom lotus-and-kurti emblem, warm palette (#4A2C2A Brown, #F2DCD2 Blush, #6E8B6B Sage, #C25B7A Rose), and individual poly-packaging ready for hand delivery or gifting.",
+        "Digital Presence (@revaf.ashion): Published 2 feed posts (six-design catalogue & 'Effortless. Elegant. Everyday.' collage) + customer unboxing thank-you story, reaching 35 followers and 4 launch comments (including 2 direct price/colour buyer asks)."
       ],
-      impact:
-        "Rolled out across new logos in Q1 and renewals in Q2, expanding Net Dollar Retention by 900 bps and adding $9.4M in net-new ARR within 12 months."
-    },
-    "ma-valuation": {
-      kicker: "M&A · Corporate Finance",
-      title: "Buy-Side Valuation & Synergy Model: Regional Logistics Roll-Up",
-      kpis: [
-        { value: "$115M", label: "Enterprise Value" },
-        { value: "21.4%", label: "Base-Case Sponsor IRR" },
-        { value: "4.2x → 2.6x", label: "5-Year De-leveraging" }
-      ],
-      situation:
-        "Evaluated a mid-market cold-chain logistics operator as a platform acquisition for a growth-equity thesis amid fluctuating diesel costs and warehouse labor inflation.",
-      approach: [
-        "Constructed a 3-statement operating and LBO model with toggleable fuel-surcharge pass-through and utilization sensitivities.",
-        "Benchmarked EV/EBITDA multiples across 11 precedent logistics transactions (8.5x–11.2x).",
-        "Quantified $4.8M in route-density and procurement synergies phased over 24 months post-close."
-      ],
-      impact:
-        "Delivered an investment committee memo recommending a structured earn-out tied to cold-storage occupancy thresholds, protecting downside IRR above 16%."
-    },
-    "fintech-onboarding": {
-      kicker: "Product Strategy · Growth Operations",
-      title: "AI-Assisted Underwriting & Merchant Onboarding Funnel Redesign",
-      kpis: [
-        { value: "+28%", label: "Merchant Activation" },
-        { value: "5d → 14h", label: "Time to First Txn" },
-        { value: "$4.2M", label: "First-Year Cross-Sell" }
-      ],
-      situation:
-        "44% of approved SMB leads abandoned onboarding during manual KYB/KYC document verification, inflating effective CAC payback beyond 14 months.",
-      approach: [
-        "Instrumented step-level funnel telemetry in SQL to isolate the highest-friction verification screens.",
-        "Co-led a cross-functional squad (Product, Risk, Engineering) to introduce progressive document capture and instant bank-account micro-verification.",
-        "Validated changes via a 6-week controlled A/B test across 6,200 new merchant signups."
-      ],
-      impact:
-        "Lifted 14-day activation by 28%, compressed time-to-first-transaction from 5 days to 14 hours, and unlocked $4.2M in incremental SMB lending cross-sell."
-    },
-    "market-entry": {
-      kicker: "Market Entry · National MBA Case Competition",
-      title: "ASEAN Decarbonization Grid Storage Entry Strategy",
-      kpis: [
-        { value: "1st / 36", label: "Competition Placement" },
-        { value: "$1.9B", label: "Serviceable Market (2030)" },
-        { value: "Yr 3", label: "Cash-Flow Breakeven" }
-      ],
-      situation:
-        "A North American utility-scale battery manufacturer sought a capital-efficient entry path into Southeast Asia’s industrial microgrid market.",
-      approach: [
-        "Built bottom-up TAM/SAM models for Singapore, Vietnam, and Malaysia weighted by industrial tariff spreads and grid reliability indices.",
-        "Assessed regulatory ownership caps and tariff exposure, recommending a local EPC joint-venture over greenfield buildout.",
-        "Defined staged capex gates tied to 150 MWh contracted backlog milestones."
-      ],
-      impact:
-        "Awarded 1st Place out of 36 MBA teams by senior partner judges for rigorous capital risk mitigation and actionable 18-month execution roadmap."
+      outcome:
+        "Delivered 45 paid cashless UPI transactions (UTR-verified, zero cash sales) for 56 kurtis, averaging ₹361 per kurti (modal price ₹300 in 19 orders; 29/45 orders ≤ ₹350; largest bulk order ₹3,500 for 9 kurtis). Achieved ₹20,225 revenue (101.1% of the ₹20,000 target) and ₹20,025 profit after ₹200 packaging expenses (99.0% net margin on recorded expenses)."
     }
   };
 
-  const INSIGHTS = {
-    "agentic-pricing": {
-      kicker: "Perspective · SaaS Strategy",
-      title: "Why Seat-Based Pricing Breaks in the Era of Agentic Workflows",
-      sections: [
-        {
-          heading: "The Structural Mismatch",
-          text: "Traditional B2B SaaS monetized headcount growth. When AI agents automate tier-1 support, reconciliation, or outbound research, customers need fewer human seats—creating a perverse ceiling on vendor revenue even as delivered value rises."
-        },
-        {
-          heading: "The Transition Playbook",
-          text: "Winning software teams pair a predictable platform fee (for CFO budget certainty) with outcome- or task-unit metering (resolved tickets, processed invoices, qualified meetings). Start by shadow-billing usage metrics for two quarters before renegotiating enterprise contracts."
-        }
-      ]
+  const CERTIFICATES = {
+    "agentic-ai": {
+      kicker: "EY eLearning Certificate · Nov 29, 2026",
+      title: "Agentic AI eLearning Program",
+      kpis: [
+        { value: "EY LLP", label: "Verified By" },
+        { value: "QV5JRL9PE82TE", label: "Certificate No" },
+        { value: "2 Hours", label: "Duration" }
+      ],
+      overview:
+        "Certificate of Completion awarded to Akshit Rangra by Ernst & Young Associates LLP on Sunday, Nov 29, 2026 for successfully completing the Agentic AI eLearning program.",
+      skills: [
+        "Autonomous AI Agent Architectures & Tool-Use Loops",
+        "Task Decomposition, Planning & Multi-Step Reasoning",
+        "Human-in-the-Loop Governance for Enterprise Agents",
+        "Business Workflow Automation & Operational Impact"
+      ],
+      takeaway:
+        "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: QV5JRL9PE82TE).",
+      pdfUrl: "certificates/Agentic%20AI-certificate.pdf"
     },
-    "ai-margins": {
-      kicker: "Perspective · Corporate Finance",
-      title: "Evaluating AI Gross Margins: Inference Costs vs. Pricing Power",
-      sections: [
-        {
-          heading: "Look Beyond Blended Gross Margin",
-          text: "In diligence, blended 70% software margins often mask 35% margins on new AI SKUs driven by heavy LLM token volume and vector retrieval overhead."
-        },
-        {
-          heading: "Three Diligence Questions",
-          text: "1) Does the product route simple tasks to smaller distilled models? 2) Is proprietary workflow context creating switching costs? 3) Can price tiers scale faster than compute intensity as customers mature?"
-        }
-      ]
+    "prompt-a-thon": {
+      kicker: "Hackathon Certificate · Sep 25–26, 2026",
+      title: "PROMPT-A-THON 2026 — Certificate of Participation",
+      kpis: [
+        { value: "GRIFFIN & ATLANTA", label: "Organised By" },
+        { value: "74951283-BCAC…", label: "Verification ID" },
+        { value: "Sep 25–26, 2026", label: "Event Dates" }
+      ],
+      overview:
+        "Certificate of Participation presented to Akshit Rangra for participating in PROMPT-A-THON 2026 (25–26 September 2026), organised by Student Organisation GRIFFIN in collaboration with Student Organisation ATLANTA.",
+      skills: [
+        "Rapid AI Prompt Prototyping Under Hackathon Constraints",
+        "Signed by Ayush Jha (Founder & CEO, ATLANTA) & Yashika Bhatia (CEO, Launch Crew)",
+        "Collaborative Problem Solving & Solution Pitching",
+        "Publicly Verifiable Credential via GiveMyCertificate"
+      ],
+      takeaway:
+        "Official Verification ID: 74951283-BCAC-4615-B1E8-28132787510C.",
+      pdfUrl: "certificates/74951283-bcac-4615-b1e8-28132787510c.pdf",
+      verifyUrl: "https://verification.givemycertificate.com/v/74951283-bcac-4615-b1e8-28132787510c"
     },
-    "pmi-gtm": {
-      kicker: "Perspective · Post-Merger Integration",
-      title: "The First 90 Days of Post-Merger GTM Integration",
-      sections: [
-        {
-          heading: "Protect Pipeline Before Optimizing Org Charts",
-          text: "Most M&A revenue synergies slip in months 1–3 due to territory confusion and frozen compensation plans. Preserve existing account ownership during the first full quarter while launching targeted cross-sell SPIFFs."
-        },
-        {
-          heading: "Single Source of Customer Truth",
-          text: "Prioritize CRM account-ID mapping and unified renewal calendars in the first 30 days so leadership can spot overlapping enterprise relationships early."
-        }
-      ]
+    "ai-spreadsheets": {
+      kicker: "EY eLearning Certificate · Nov 27, 2026",
+      title: "AI In Spreadsheets eLearning Program",
+      kpis: [
+        { value: "EY LLP", label: "Verified By" },
+        { value: "9LD6VFSVSNWIM", label: "Certificate No" },
+        { value: "2 Hours", label: "Duration" }
+      ],
+      overview:
+        "Certificate of Completion awarded to Akshit Rangra by Ernst & Young Associates LLP on Friday, Nov 27, 2026 for successfully completing the AI In Spreadsheets eLearning program.",
+      skills: [
+        "AI-Assisted Formula Generation & Data Cleaning",
+        "Automated Financial & KPI Summary Tables",
+        "Scenario Analysis & Sensitivity Modeling Support",
+        "Auditability & Error Checking in AI Spreadsheets"
+      ],
+      takeaway:
+        "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: 9LD6VFSVSNWIM).",
+      pdfUrl: "certificates/AI%20in%20Spreadsheets%20-certificate%20(1).pdf"
+    },
+    entrepreneurship: {
+      kicker: "EY eLearning Certificate · Nov 30, 2026",
+      title: "Entrepreneurship & Innovation eLearning Program",
+      kpis: [
+        { value: "EY LLP", label: "Verified By" },
+        { value: "VO7BLT76UITLK", label: "Certificate No" },
+        { value: "2 Hours", label: "Duration" }
+      ],
+      overview:
+        "Certificate of Completion awarded to Akshit Rangra by Ernst & Young Associates LLP on Monday, Nov 30, 2026 for successfully completing the Entrepreneurship & Innovation eLearning program.",
+      skills: [
+        "Opportunity Identification & Venture Framing",
+        "Business Model Canvas & Value Proposition Design",
+        "Customer Discovery & Go-to-Market Experimentation",
+        "Innovation Strategy & Scalable Execution"
+      ],
+      takeaway:
+        "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: VO7BLT76UITLK).",
+      pdfUrl: "certificates/Entrepreneurship%20%26%20Innovation-certificate.pdf"
+    },
+    "prompt-engineering": {
+      kicker: "EY eLearning Certificate · Nov 27, 2026",
+      title: "Prompt Engineering for Study and Work eLearning",
+      kpis: [
+        { value: "EY LLP", label: "Verified By" },
+        { value: "ACE37NFOVTS7S", label: "Certificate No" },
+        { value: "2 Hours", label: "Duration" }
+      ],
+      overview:
+        "Certificate of Completion awarded to Akshit Rangra by Ernst & Young Associates LLP on Friday, Nov 27, 2026 for successfully completing the Prompt Engineering for Study and Work eLearning program.",
+      skills: [
+        "Zero-Shot, Few-Shot & Chain-of-Thought Prompting",
+        "Context Structuring & Output Format Constraints",
+        "Research Synthesis & Executive Writing Workflows",
+        "Iterative Prompt Evaluation & Hallucination Reduction"
+      ],
+      takeaway:
+        "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: ACE37NFOVTS7S).",
+      pdfUrl: "certificates/Prompt%20Engineering%20for%20Study%20and%20Work-certificate%20(1).pdf"
+    },
+    "ai-productivity": {
+      kicker: "EY eLearning Certificate · Nov 23, 2026",
+      title: "AI for Productivity eLearning Program",
+      kpis: [
+        { value: "EY LLP", label: "Verified By" },
+        { value: "GRYR0O0CMZIJ9", label: "Certificate No" },
+        { value: "2 Hours", label: "Duration" }
+      ],
+      overview:
+        "Certificate of Completion awarded to Akshit Rangra by Ernst & Young Associates LLP on Monday, Nov 23, 2026 for successfully completing the AI for Productivity eLearning program.",
+      skills: [
+        "Workflow Acceleration Across Docs, Decks & Notes",
+        "Meeting Summarization & Action-Item Extraction",
+        "Structured Analytical Drafting with AI Copilots",
+        "Time-Saving Operational Playbooks"
+      ],
+      takeaway:
+        "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: GRYR0O0CMZIJ9).",
+      pdfUrl: "certificates/AI%20for%20Productivity%20-certificate%20(2).pdf"
+    },
+    "design-thinking": {
+      kicker: "EY eLearning Certificate · Nov 29, 2026",
+      title: "Design Thinking & UX/UI Fundamentals eLearning",
+      kpis: [
+        { value: "EY LLP", label: "Verified By" },
+        { value: "548TGCXOTFS38", label: "Certificate No" },
+        { value: "2 Hours", label: "Duration" }
+      ],
+      overview:
+        "Certificate of Completion awarded to Akshit Rangra by Ernst & Young Associates LLP on Sunday, Nov 29, 2026 for successfully completing the Design Thinking & UX/UI Fundamentals eLearning program.",
+      skills: [
+        "Empathize, Define, Ideate, Prototype & Test Framework",
+        "User Journey Mapping & Friction Diagnostics",
+        "Wireframing & Information Hierarchy Principles",
+        "Usability Testing & Product Iteration"
+      ],
+      takeaway:
+        "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: 548TGCXOTFS38).",
+      pdfUrl: "certificates/Design%20Thinking%20%26%20UX_UI-certificate.pdf"
+    },
+    "responsible-ai": {
+      kicker: "EY eLearning Certificate · Nov 30, 2026",
+      title: "Responsible AI and Ethics eLearning Program",
+      kpis: [
+        { value: "EY LLP", label: "Verified By" },
+        { value: "XIKWCCN5WYJTD", label: "Certificate No" },
+        { value: "2 Hours", label: "Duration" }
+      ],
+      overview:
+        "Certificate of Completion awarded to Akshit Rangra by Ernst & Young Associates LLP on Monday, Nov 30, 2026 for successfully completing the Responsible AI and Ethics eLearning program.",
+      skills: [
+        "AI Fairness, Bias Mitigation & Explainability",
+        "Data Privacy, Consent & Regulatory Compliance",
+        "Enterprise AI Governance & Accountability Frameworks",
+        "Ethical Risk Assessment in Product Deployment"
+      ],
+      takeaway:
+        "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: XIKWCCN5WYJTD).",
+      pdfUrl: "certificates/Responsible%20AI%20%26%20Ethics-certificate.pdf"
+    },
+    "ai-cybersecurity": {
+      kicker: "EY eLearning Certificate · Nov 28, 2026",
+      title: "AI Powered Cybersecurity eLearning Program",
+      kpis: [
+        { value: "EY LLP", label: "Verified By" },
+        { value: "PU99PCZE1YUU4", label: "Certificate No" },
+        { value: "2 Hours", label: "Duration" }
+      ],
+      overview:
+        "Certificate of Completion awarded to Akshit Rangra by Ernst & Young Associates LLP on Saturday, Nov 28, 2026 for successfully completing the AI Powered Cybersecurity eLearning program.",
+      skills: [
+        "AI-Driven Threat Detection & Behavioral Analytics",
+        "Automated Incident Triage & Defense Workflows",
+        "Adversarial AI, Phishing & Deepfake Risk Awareness",
+        "Enterprise Cyber Resilience Posture"
+      ],
+      takeaway:
+        "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: PU99PCZE1YUU4).",
+      pdfUrl: "certificates/AI%20Powered%20Cybersecurity%20-certificate.pdf"
+    },
+    "ai-creativity": {
+      kicker: "EY eLearning Certificate · Nov 28, 2026",
+      title: "AI In Creativity eLearning Program",
+      kpis: [
+        { value: "EY LLP", label: "Verified By" },
+        { value: "DL0N9BTP6MVGY", label: "Certificate No" },
+        { value: "2 Hours", label: "Duration" }
+      ],
+      overview:
+        "Certificate of Completion awarded to Akshit Rangra by Ernst & Young Associates LLP on Saturday, Nov 28, 2026 for successfully completing the AI In Creativity eLearning program.",
+      skills: [
+        "Generative Brainstorming & Concept Exploration",
+        "Brand Narrative & Campaign Ideation with AI",
+        "Multimodal Creative Direction & Curation",
+        "Balancing Originality with AI Acceleration"
+      ],
+      takeaway:
+        "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: DL0N9BTP6MVGY).",
+      pdfUrl: "certificates/AI%20Creativity%20-certificate.pdf"
+    },
+    "media-literacy": {
+      kicker: "EY eLearning Certificate · Nov 29, 2026",
+      title: "Information & Media Literacy eLearning Program",
+      kpis: [
+        { value: "EY LLP", label: "Verified By" },
+        { value: "UNFTC89BWE5KD", label: "Certificate No" },
+        { value: "2 Hours", label: "Duration" }
+      ],
+      overview:
+        "Certificate of Completion awarded to Akshit Rangra by Ernst & Young Associates LLP on Sunday, Nov 29, 2026 for successfully completing the Information & Media Literacy eLearning program.",
+      skills: [
+        "Source Credibility & Fact-Checking Methodologies",
+        "Evaluating Synthetic Media & Misinformation Signals",
+        "Algorithmic Curation & Confirmation Bias Awareness",
+        "Evidence-Based Decision Communication"
+      ],
+      takeaway:
+        "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: UNFTC89BWE5KD).",
+      pdfUrl: "certificates/Information%20%26%20Media%20Literacy-certificate.pdf"
+    },
+    "ai-literacy": {
+      kicker: "EY eLearning Certificate · Oct 07, 2026",
+      title: "AI Literacy Essentials eLearning Program",
+      kpis: [
+        { value: "EY LLP", label: "Verified By" },
+        { value: "FIMYAELVY52VS", label: "Certificate No" },
+        { value: "2 Hours", label: "Duration" }
+      ],
+      overview:
+        "Certificate of Completion awarded to Akshit Rangra by Ernst & Young Associates LLP on Wednesday, Oct 07, 2026 for successfully completing the AI Literacy Essentials eLearning program.",
+      skills: [
+        "Core Artificial Intelligence & Machine Learning Concepts",
+        "Large Language Models: Capabilities & Boundaries",
+        "Enterprise AI Use-Case Identification",
+        "Foundational AI Fluency for Business Leaders"
+      ],
+      takeaway:
+        "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: FIMYAELVY52VS).",
+      pdfUrl: "certificates/AI%20Literacy%20Essentials-certificate%20(1).pdf"
     }
   };
 
@@ -242,7 +388,6 @@
 
   navLinks.forEach((link) => link.addEventListener("click", closeMobileNav));
 
-  // Scroll spy
   const sections = $$("main section[id]");
   const spyObserver = new IntersectionObserver(
     (entries) => {
@@ -281,8 +426,9 @@
   });
 
   // ---------------------------------------------------------------------------
-  // Hero Interactive Showcase Switcher + Subtle Mouse Parallax
+  // Hero Interactive & Auto-Sliding Showcase + Mouse Parallax
   // ---------------------------------------------------------------------------
+  const heroShowcase = $(".hero-showcase");
   const centerpieceVisual = $("#centerpiece-visual");
   const heroWord = $("#hero-giant-word");
   const heroCaption = $("#hero-caption-text");
@@ -291,7 +437,9 @@
   const stageDots = $$(".stage-dot");
   const showcaseStage = $("#showcase-stage");
 
-  let activeSlideIndex = 0;
+  const AUTO_SLIDE_MS = 3800;
+  let currentSlideIndex = 0;
+  let autoSlideTimer = null;
 
   const updateSideCard = (btn, data) => {
     if (!btn) return;
@@ -304,60 +452,115 @@
     btn.dataset.targetSlide = String(data.targetIndex);
   };
 
-  const renderHeroSlide = (index) => {
-    activeSlideIndex = index;
-    const slide = HERO_SLIDES[index];
+  const renderHeroSlide = (index, animate = true) => {
+    const normalizedIndex = ((index % HERO_SLIDES.length) + HERO_SLIDES.length) % HERO_SLIDES.length;
+    currentSlideIndex = normalizedIndex;
+    const slide = HERO_SLIDES[normalizedIndex];
     if (!slide) return;
 
-    if (heroWord) {
-      heroWord.style.opacity = "0";
-      heroWord.style.transform = "translate(-50%, -44%)";
+    const applyContent = () => {
+      if (heroWord) heroWord.textContent = slide.word;
+      if (centerpieceVisual) centerpieceVisual.innerHTML = slide.svg;
+      if (heroCaption) heroCaption.textContent = slide.caption;
+      updateSideCard(stageLeftBtn, slide.left);
+      updateSideCard(stageRightBtn, slide.right);
+    };
+
+    if (!animate) {
+      applyContent();
+    } else {
+      if (heroWord) {
+        heroWord.style.opacity = "0";
+        heroWord.style.transform = "translate(-50%, -44%)";
+      }
+      if (centerpieceVisual) {
+        centerpieceVisual.style.opacity = "0";
+        centerpieceVisual.style.transform = "scale(0.92)";
+      }
+      heroCaption?.classList.add("is-fading");
+      stageLeftBtn?.classList.add("is-fading");
+      stageRightBtn?.classList.add("is-fading");
+
       setTimeout(() => {
-        heroWord.textContent = slide.word;
-        heroWord.style.opacity = "1";
-        heroWord.style.transform = "translate(-50%, -50%)";
-      }, 140);
+        applyContent();
+        if (heroWord) {
+          heroWord.style.opacity = "1";
+          heroWord.style.transform = "translate(-50%, -50%)";
+        }
+        if (centerpieceVisual) {
+          centerpieceVisual.style.opacity = "1";
+          centerpieceVisual.style.transform = "scale(1)";
+        }
+        heroCaption?.classList.remove("is-fading");
+        stageLeftBtn?.classList.remove("is-fading");
+        stageRightBtn?.classList.remove("is-fading");
+      }, 170);
     }
 
-    if (centerpieceVisual) {
-      centerpieceVisual.style.opacity = "0";
-      centerpieceVisual.style.transform = "scale(0.94)";
-      setTimeout(() => {
-        centerpieceVisual.innerHTML = slide.svg;
-        centerpieceVisual.style.opacity = "1";
-        centerpieceVisual.style.transform = "scale(1)";
-      }, 140);
-    }
-
-    if (heroCaption) heroCaption.textContent = slide.caption;
-    updateSideCard(stageLeftBtn, slide.left);
-    updateSideCard(stageRightBtn, slide.right);
-
+    // Restart dot progress animation cleanly
     stageDots.forEach((dot, idx) => {
-      dot.classList.toggle("active", idx === index);
+      dot.classList.remove("active");
+      if (idx === normalizedIndex) {
+        void dot.offsetWidth;
+        dot.classList.add("active");
+      }
     });
   };
 
-  renderHeroSlide(0);
+  const stopAutoSlide = () => {
+    if (autoSlideTimer) {
+      clearInterval(autoSlideTimer);
+      autoSlideTimer = null;
+    }
+    heroShowcase?.classList.add("is-paused");
+  };
+
+  const startAutoSlide = () => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    stopAutoSlide();
+    heroShowcase?.classList.remove("is-paused");
+    autoSlideTimer = setInterval(() => {
+      renderHeroSlide(currentSlideIndex + 1, true);
+    }, AUTO_SLIDE_MS);
+  };
+
+  renderHeroSlide(0, false);
+  startAutoSlide();
+
+  heroShowcase?.addEventListener("mouseenter", stopAutoSlide);
+  heroShowcase?.addEventListener("mouseleave", startAutoSlide);
+  heroShowcase?.addEventListener("focusin", stopAutoSlide);
+  heroShowcase?.addEventListener("focusout", (e) => {
+    if (!heroShowcase.contains(e.relatedTarget)) {
+      startAutoSlide();
+    }
+  });
+
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) stopAutoSlide();
+    else startAutoSlide();
+  });
 
   stageLeftBtn?.addEventListener("click", () => {
     const next = parseInt(stageLeftBtn.dataset.targetSlide || "1", 10);
-    renderHeroSlide(next);
+    renderHeroSlide(next, true);
+    startAutoSlide();
   });
 
   stageRightBtn?.addEventListener("click", () => {
     const next = parseInt(stageRightBtn.dataset.targetSlide || "2", 10);
-    renderHeroSlide(next);
+    renderHeroSlide(next, true);
+    startAutoSlide();
   });
 
   stageDots.forEach((dot) => {
     dot.addEventListener("click", () => {
       const idx = parseInt(dot.dataset.slideIndex || "0", 10);
-      renderHeroSlide(idx);
+      renderHeroSlide(idx, true);
+      startAutoSlide();
     });
   });
 
-  // Subtle pointer parallax on the floating centerpiece
   showcaseStage?.addEventListener("mousemove", (e) => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const rect = showcaseStage.getBoundingClientRect();
@@ -422,42 +625,42 @@
   $$("[data-count]").forEach((el) => counterObserver.observe(el));
 
   // ---------------------------------------------------------------------------
-  // Filters: Case Studies & Experience
+  // Filters: Projects & Certificates
   // ---------------------------------------------------------------------------
-  const caseFilterBtns = $$("[data-case-filter]");
-  const caseCards = $$("#cases-grid .case-card");
+  const projectFilterBtns = $$("[data-project-filter]");
+  const projectCards = $$("#projects-grid .project-card");
 
-  caseFilterBtns.forEach((btn) => {
+  projectFilterBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
-      const filter = btn.dataset.caseFilter;
-      caseFilterBtns.forEach((b) => {
+      const filter = btn.dataset.projectFilter;
+      projectFilterBtns.forEach((b) => {
         b.classList.toggle("active", b === btn);
         b.setAttribute("aria-selected", String(b === btn));
       });
-      caseCards.forEach((card) => {
+      projectCards.forEach((card) => {
         card.classList.toggle("is-hidden", !(filter === "all" || card.dataset.category === filter));
       });
     });
   });
 
-  const expFilterBtns = $$("[data-exp-filter]");
-  const expItems = $$("#experience-list .exp-card");
+  const certFilterBtns = $$("[data-cert-filter]");
+  const certCards = $$("#certs-grid .cert-card");
 
-  expFilterBtns.forEach((btn) => {
+  certFilterBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
-      const filter = btn.dataset.expFilter;
-      expFilterBtns.forEach((b) => {
+      const filter = btn.dataset.certFilter;
+      certFilterBtns.forEach((b) => {
         b.classList.toggle("active", b === btn);
         b.setAttribute("aria-selected", String(b === btn));
       });
-      expItems.forEach((item) => {
-        item.classList.toggle("is-hidden", !(filter === "all" || item.dataset.expType === filter));
+      certCards.forEach((card) => {
+        card.classList.toggle("is-hidden", !(filter === "all" || card.dataset.certCategory === filter));
       });
     });
   });
 
   // ---------------------------------------------------------------------------
-  // Modals (Case Study, Insights, and Resume)
+  // Modals (Project Details, Certificate Details & Resume)
   // ---------------------------------------------------------------------------
   const detailModal = $("#detail-modal");
   const modalKicker = $("#modal-kicker");
@@ -487,10 +690,10 @@
     if (lastFocusedEl instanceof HTMLElement) lastFocusedEl.focus();
   };
 
-  $$("[data-open-case]").forEach((btn) => {
+  $$("[data-open-project]").forEach((btn) => {
     btn.addEventListener("click", () => {
-      const id = btn.dataset.openCase;
-      const data = id ? CASE_STUDIES[id] : null;
+      const id = btn.dataset.openProject;
+      const data = id ? PROJECTS[id] : null;
       if (!data || !modalKicker || !modalTitle || !modalBody) return;
 
       modalKicker.textContent = data.kicker;
@@ -507,30 +710,52 @@
             )
             .join("")}
         </div>
-        <h4>Business Context</h4>
-        <p>${data.situation}</p>
-        <h4>Analytical Approach</h4>
+        <h4>Project Scope</h4>
+        <p>${data.overview}</p>
+        <h4>Methodology &amp; Deliverables</h4>
         <ul>
-          ${data.approach.map((step) => `<li>${step}</li>`).join("")}
+          ${data.deliverables.map((item) => `<li>${item}</li>`).join("")}
         </ul>
-        <h4>Outcome &amp; Strategic Impact</h4>
-        <p>${data.impact}</p>
+        <h4>Measured Outcome</h4>
+        <p>${data.outcome}</p>
       `;
       openModal(detailModal);
     });
   });
 
-  $$("[data-open-insight]").forEach((btn) => {
+  $$("[data-open-cert]").forEach((btn) => {
     btn.addEventListener("click", () => {
-      const id = btn.dataset.openInsight;
-      const data = id ? INSIGHTS[id] : null;
+      const id = btn.dataset.openCert;
+      const data = id ? CERTIFICATES[id] : null;
       if (!data || !modalKicker || !modalTitle || !modalBody) return;
 
       modalKicker.textContent = data.kicker;
       modalTitle.textContent = data.title;
-      modalBody.innerHTML = data.sections
-        .map((sec) => `<h4>${sec.heading}</h4><p>${sec.text}</p>`)
-        .join("");
+      modalBody.innerHTML = `
+        <div class="modal-kpi-strip">
+          ${data.kpis
+            .map(
+              (kpi) => `
+            <div>
+              <strong>${kpi.value}</strong>
+              <span>${kpi.label}</span>
+            </div>`
+            )
+            .join("")}
+        </div>
+        <h4>Credential Overview</h4>
+        <p>${data.overview}</p>
+        <h4>Core Competencies Covered</h4>
+        <ul>
+          ${data.skills.map((skill) => `<li>${skill}</li>`).join("")}
+        </ul>
+        <h4>Verification Record</h4>
+        <p>${data.takeaway}</p>
+        <div class="modal-cert-actions">
+          ${data.pdfUrl ? `<a class="modal-action-btn" href="${data.pdfUrl}" target="_blank" rel="noopener noreferrer">View Certificate PDF ↗</a>` : ""}
+          ${data.verifyUrl ? `<a class="modal-action-btn modal-action-btn-secondary" href="${data.verifyUrl}" target="_blank" rel="noopener noreferrer">Official Verification Link ↗</a>` : ""}
+        </div>
+      `;
       openModal(detailModal);
     });
   });
@@ -571,7 +796,7 @@
 
   $$(".copy-email-btn").forEach((btn) => {
     btn.addEventListener("click", async () => {
-      const email = btn.dataset.email || "aarav.mehta.mba@example.com";
+      const email = btn.dataset.email || "akshitrangra62@gmail.com";
       try {
         await navigator.clipboard.writeText(email);
         showToast("Email copied to clipboard");
@@ -624,7 +849,7 @@
     if (!valid) return;
 
     if (formStatus) {
-      formStatus.textContent = `Thanks, ${nameVal}! Your note has been recorded for Aarav Mehta.`;
+      formStatus.textContent = `Thanks, ${nameVal}! Your note has been recorded for Akshit Rangra.`;
     }
     showToast("Message sent successfully");
     contactForm.reset();
