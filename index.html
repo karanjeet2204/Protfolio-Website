@@ -1,17 +1,17 @@
 <!DOCTYPE html>
-<html lang="en" data-palette="coral">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Akshit Rangra — MBA ’28 Portfolio | Projects &amp; Certificates</title>
+  <title>Akshit Rangra — MBA ’28 | Brand, Data &amp; AI Portfolio</title>
   <meta
     name="description"
-    content="Portfolio of Akshit Rangra, MBA Candidate (Class of 2028, Term 1 · Module 2). Explore the REVA 'Brand the Unbranded' marketing project and 12 verified AI &amp; strategy certificates."
+    content="Portfolio of Akshit Rangra, MBA Student (Class of 2028, Term 1 · Module 2). Explore the REVA 'Brand the Unbranded' marketing project and 28 verified Data Analytics, BI &amp; AI certificates."
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
@@ -19,47 +19,24 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Minimal Transparent Top Header -->
+  <!-- Top Navigation -->
   <header class="site-header" id="top">
     <div class="container nav-container">
-      <a href="#top" class="brand" aria-label="Akshit Rangra Home">
-        <span class="brand-script">akshit rangra</span>
-        <span class="brand-sub">MBA ’28 · TERM 1 · MODULE 2</span>
+      <a href="#home" class="brand-logo" aria-label="Akshit Rangra Home">
+        AKSHIT<span>.</span>
       </a>
 
       <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
         <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
           <li><a href="#projects" class="nav-link">Projects</a></li>
           <li><a href="#certificates" class="nav-link">Certificates</a></li>
-          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li><a href="#contact" class="nav-link">Contact me</a></li>
         </ul>
       </nav>
 
       <div class="nav-actions">
-        <div class="palette-dots" role="group" aria-label="Gradient theme mood">
-          <button type="button" class="palette-dot active" data-set-palette="coral" title="Coral Rose theme" aria-label="Coral Rose theme"></button>
-          <button type="button" class="palette-dot" data-set-palette="cobalt" title="Electric Cobalt theme" aria-label="Electric Cobalt theme"></button>
-          <button type="button" class="palette-dot" data-set-palette="plum" title="Velvet Plum theme" aria-label="Velvet Plum theme"></button>
-        </div>
-
-        <button type="button" class="header-pill-btn" id="open-resume-btn">
-          Resume
-        </button>
-
-        <a
-          href="https://www.linkedin.com/in/akshit-rangra-6691113a4?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="icon-link"
-          aria-label="Akshit Rangra LinkedIn Profile"
-        >
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path>
-            <rect x="2" y="9" width="4" height="12"></rect>
-            <circle cx="4" cy="4" r="2"></circle>
-          </svg>
-        </a>
-
+        <a href="#contact" class="btn-orange btn-sm">Hire Me</a>
         <button
           type="button"
           class="menu-toggle"
@@ -77,107 +54,137 @@
   </header>
 
   <main id="main-content">
-    <!-- Full-Bleed Gradient Showcase Hero -->
-    <section class="hero-showcase" aria-label="Featured MBA Pillars">
-      <div class="hero-glow" aria-hidden="true"></div>
+    <!-- Hero Landing Section (Dark Matte Charcoal & Orange Theme) -->
+    <section class="hero" id="home" aria-label="Introduction">
+      <div class="hero-ambient-glow" aria-hidden="true"></div>
 
-      <div class="container hero-stage-wrap">
-        <p class="hero-top-tag">
-          MBA CANDIDATE ’28 · TERM 1, MODULE 2 · BRANDING, MARKETING &amp; AI FLUENCY
-        </p>
+      <div class="container hero-grid">
+        <!-- Left Info Column -->
+        <div class="hero-left">
+          <p class="hero-intro">Hi I am</p>
+          <h2 class="hero-name">Akshit Rangra</h2>
 
-        <!-- Interactive Floating Triad + Giant Overlapping Wordmark -->
-        <div class="showcase-stage" id="showcase-stage">
-          <button
-            type="button"
-            class="float-item float-side float-left"
-            id="stage-left-btn"
-            aria-label="Switch showcase to REVA Campus Brand"
-          >
-            <div class="float-object obj-finance">
-              <div class="obj-badge">MKTM503 · REVA</div>
-              <div class="obj-figure">₹20,225</div>
-              <div class="obj-caption">101.1% Target</div>
-            </div>
-            <div class="floor-shadow floor-shadow-sm" aria-hidden="true"></div>
-          </button>
+          <h1 class="hero-role-wrap">
+            <span class="hero-role" id="hero-role-word">Brand &amp; Data Analyst</span>
+          </h1>
 
-          <div class="float-center-wrap">
-            <div class="float-item float-center" id="stage-center-obj">
-              <div class="centerpiece-orb" id="centerpiece-visual"></div>
-              <h1 class="hero-giant-word" id="hero-giant-word">branding</h1>
-            </div>
-            <div class="floor-shadow floor-shadow-lg" aria-hidden="true"></div>
-          </div>
-
-          <button
-            type="button"
-            class="float-item float-side float-right"
-            id="stage-right-btn"
-            aria-label="Switch showcase to AI & Prompt Credentials"
-          >
-            <div class="float-object obj-product">
-              <div class="obj-badge">EY &amp; HACKATHON</div>
-              <div class="obj-figure">12</div>
-              <div class="obj-caption">Verified Certs</div>
-            </div>
-            <div class="floor-shadow floor-shadow-sm" aria-hidden="true"></div>
-          </button>
-        </div>
-
-        <div class="hero-caption-bar">
-          <p class="hero-caption-text" id="hero-caption-text">
-            Currently pursuing MBA (Class of 2028 · Term 1, Module 2) — launched REVA Kurtis &amp; More (₹20,225 revenue across 45 UPI orders) alongside 12 verified AI &amp; strategy credentials.
+          <p class="hero-bio" id="hero-caption-text">
+            Currently pursuing MBA (Class of 2028 · Term 1, Module 2) — launched REVA Kurtis &amp; More (₹20,225 revenue across 45 UPI orders) alongside 28 verified Data Analytics, BI &amp; AI credentials.
           </p>
-          <div class="hero-stage-actions">
-            <a href="#projects" class="btn-glass">Explore REVA Project</a>
-            <a href="#certificates" class="btn-glass-ghost">View 12 Certificates</a>
+
+          <!-- Circular Social / Quick-Action Icons -->
+          <div class="hero-socials" aria-label="Quick links">
+            <a
+              href="https://www.linkedin.com/in/akshit-rangra-6691113a4?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-circle"
+              aria-label="LinkedIn Profile"
+              title="LinkedIn"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+
+            <button
+              type="button"
+              class="social-circle copy-email-btn"
+              data-email="akshitrangra62@gmail.com"
+              aria-label="Copy Email Address"
+              title="Copy Email: akshitrangra62@gmail.com"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </button>
+
+            <a
+              href="https://www.instagram.com/revaf.ashion/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-circle"
+              aria-label="REVA Instagram @revaf.ashion"
+              title="REVA Brand Instagram"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+
+            <a
+              href="certificates/REVA%20CA%20Report.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-circle"
+              aria-label="REVA Project Report PDF"
+              title="REVA CA Report PDF"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Primary CTA Buttons -->
+          <div class="hero-cta-row">
+            <a href="#contact" class="btn-orange">Hire Me</a>
+            <button type="button" class="btn-dark-outline" id="open-resume-btn">Download CV</button>
+          </div>
+
+          <!-- Compact Dark Metrics Bar -->
+          <div class="hero-stats-bar" aria-label="Key milestones">
+            <div class="stat-cell">
+              <strong data-count="20225" data-prefix="₹">₹20,225</strong>
+              <span>REVA Revenue</span>
+            </div>
+            <div class="stat-cell">
+              <strong data-count="56">56</strong>
+              <span>Kurtis Sold</span>
+            </div>
+            <div class="stat-cell">
+              <strong data-count="45">45</strong>
+              <span>UPI Orders Sold</span>
+            </div>
+          </div>
+
+          <!-- Subtle Auto-Slider Indicator Dots -->
+          <div class="role-dots" role="tablist" aria-label="Role highlight slides">
+            <button type="button" class="role-dot active" data-slide-index="0" aria-label="Brand and Data Analyst"></button>
+            <button type="button" class="role-dot" data-slide-index="1" aria-label="BI and Analytics Specialist"></button>
+            <button type="button" class="role-dot" data-slide-index="2" aria-label="AI and Strategy Builder"></button>
           </div>
         </div>
 
-        <div class="stage-dots" role="tablist" aria-label="Hero showcase slides">
-          <button type="button" class="stage-dot active" data-slide-index="0" aria-label="Branding pillar"></button>
-          <button type="button" class="stage-dot" data-slide-index="1" aria-label="AI fluency pillar"></button>
-          <button type="button" class="stage-dot" data-slide-index="2" aria-label="Prompting pillar"></button>
-        </div>
-      </div>
-
-      <a href="#projects" class="scroll-down-indicator" aria-label="Scroll to project">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-          <path d="M12 4v15M6 13l6 6 6-6"></path>
-        </svg>
-      </a>
-    </section>
-
-    <!-- Metrics Ribbon -->
-    <section class="metrics-ribbon">
-      <div class="container metrics-ribbon-grid">
-        <div class="ribbon-stat" data-reveal>
-          <span class="ribbon-num" data-count="20225" data-prefix="₹">₹20,225</span>
-          <span class="ribbon-label">REVA Brand Revenue (101.1% Target)</span>
-        </div>
-        <div class="ribbon-stat" data-reveal>
-          <span class="ribbon-num" data-count="45">45</span>
-          <span class="ribbon-label">Paid UPI Orders · 56 Kurtis Sold</span>
-        </div>
-        <div class="ribbon-stat" data-reveal>
-          <span class="ribbon-num" data-count="12">12</span>
-          <span class="ribbon-label">Verified Certificates (11 EY + Hackathon)</span>
-        </div>
-        <div class="ribbon-stat" data-reveal>
-          <span class="ribbon-num" data-count="22" data-suffix=" hrs">22 hrs</span>
-          <span class="ribbon-label">EY Verified eLearning Completed</span>
+        <!-- Right Cutout Portrait over Matte Dark Circle -->
+        <div class="hero-right">
+          <div class="portrait-stage">
+            <div class="portrait-circle" aria-hidden="true"></div>
+            <img
+              src="photo-cutout.png"
+              alt="Akshit Rangra, MBA Class of 2028"
+              class="portrait-cutout"
+            />
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Projects Section -->
-    <section class="section" id="projects">
+    <!-- Featured MBA Project Section -->
+    <section class="section section-alt" id="projects">
       <div class="container">
         <div class="section-head-row" data-reveal>
           <div>
-            <span class="section-kicker">01 / Featured MBA Project</span>
-            <h2 class="section-title">Brand the Unbranded — REVA.</h2>
+            <span class="section-kicker">01 / Applied MBA Project</span>
+            <h2 class="section-title">Brand the Unbranded — REVA</h2>
           </div>
 
           <div class="course-pill-badge">
@@ -185,343 +192,148 @@
           </div>
         </div>
 
-        <div class="featured-project-wrap" id="projects-grid">
-          <article class="featured-project-card" data-reveal>
-            <div class="featured-project-visual">
-              <div class="reva-badge-row">
-                <span class="project-visual-tag">MKTM503 · Section Q1P2647</span>
-                <span class="project-visual-tag">Reg. No: 12610877</span>
-              </div>
+        <article class="featured-project-card" data-reveal>
+          <div class="featured-project-visual">
+            <div class="reva-badge-row">
+              <span class="visual-pill">Section Q1P2647</span>
+              <span class="visual-pill">Reg. No: 12610877</span>
+            </div>
 
-              <div class="reva-showcase-center">
-                <span class="reva-brand-title">REVA</span>
-                <p class="reva-tagline">Kurtis &amp; More — <em>Simple. Stylish. You.</em></p>
-                <div class="reva-swatches" aria-label="REVA Brand Colour Palette">
-                  <span class="swatch-pill"><i style="background:#4A2C2A"></i>#4A2C2A</span>
-                  <span class="swatch-pill"><i style="background:#F2DCD2"></i>#F2DCD2</span>
-                  <span class="swatch-pill"><i style="background:#6E8B6B"></i>#6E8B6B</span>
-                  <span class="swatch-pill"><i style="background:#C25B7A"></i>#C25B7A</span>
-                </div>
-              </div>
-
-              <div class="reva-mini-kpis">
-                <div>
-                  <strong>₹20,225</strong>
-                  <span>Total Revenue</span>
-                </div>
-                <div>
-                  <strong>45 / 56</strong>
-                  <span>UPI Orders / Kurtis</span>
-                </div>
-                <div>
-                  <strong>₹361</strong>
-                  <span>Avg. Price / Kurti</span>
-                </div>
-                <div>
-                  <strong>99.0%</strong>
-                  <span>Margin on Expenses</span>
-                </div>
+            <div class="reva-showcase-center">
+              <span class="reva-brand-title">REVA</span>
+              <p class="reva-tagline">Kurtis &amp; More — <em>Simple. Stylish. You.</em></p>
+              <div class="reva-swatches" aria-label="REVA Brand Colour Palette">
+                <span class="swatch-pill"><i style="background:#4A2C2A"></i>#4A2C2A</span>
+                <span class="swatch-pill"><i style="background:#F2DCD2"></i>#F2DCD2</span>
+                <span class="swatch-pill"><i style="background:#6E8B6B"></i>#6E8B6B</span>
+                <span class="swatch-pill"><i style="background:#C25B7A"></i>#C25B7A</span>
               </div>
             </div>
 
-            <div class="featured-project-body">
-              <div class="project-meta-row">
-                <span>Live Campus D2C Venture · ~8 Weeks</span>
-                <strong>Peer Rating: 9 / 10</strong>
+            <div class="reva-mini-kpis">
+              <div>
+                <strong>₹20,225</strong>
+                <span>Revenue (101.1% Target)</span>
               </div>
-              <h3>Turning Unbranded Daily-Wear Kurtis into a Campus Brand</h3>
-              <p>
-                Co-built <strong>REVA — Kurtis &amp; More</strong> for university students aged 18–24 under Marketing Management — I (MKTM503). Sourced unbranded printed and embroidered short kurtis in bulk, created a custom lotus-and-kurti logo, individual poly-packaging, and Instagram storefront <strong>@revaf.ashion</strong>, achieving <strong>₹20,225 revenue</strong> (101.1% of the ₹20,000 target) across 45 cashless UPI transactions.
-              </p>
-
-              <div class="reva-highlights-grid">
-                <div class="reva-highlight-box">
-                  <strong>STP Strategy</strong>
-                  <span>Targeted 18–24 campus students at ₹300–₹500 impulse-buy pricing (modal price ₹300; 29/45 orders ≤ ₹350).</span>
-                </div>
-                <div class="reva-highlight-box">
-                  <strong>Digital Engagement</strong>
-                  <span>Instagram @revaf.ashion (35 followers, 2 catalogue posts + thank-you story, 4 launch comments with 2 direct buyer asks).</span>
-                </div>
+              <div>
+                <strong>₹13,225</strong>
+                <span>Net Profit (₹7,000 Cost)</span>
               </div>
-
-              <div class="project-tags">
-                <span>STP Analysis</span>
-                <span>Competitor Mapping</span>
-                <span>Brand Identity</span>
-                <span>Instagram @revaf.ashion</span>
-                <span>100% UPI Sales</span>
-                <span>P&amp;L Execution</span>
+              <div>
+                <strong>45 / 56</strong>
+                <span>UPI Orders / Kurtis</span>
               </div>
+              <div>
+                <strong>65.4%</strong>
+                <span>Net Profit Margin</span>
+              </div>
+            </div>
+          </div>
 
-              <button type="button" class="project-open-btn" data-open-project="reva-brand">
-                View Full Project Report →
+          <div class="featured-project-body">
+            <div class="project-meta-row">
+              <span>Live Campus D2C Venture · ~8 Weeks</span>
+              <strong>Peer Rating: 9 / 10</strong>
+            </div>
+            <h3>Turning Unbranded Daily-Wear Kurtis into a Campus Brand</h3>
+            <p>
+              Co-built <strong>REVA — Kurtis &amp; More</strong> for university students aged 18–24 under Marketing Management — I (MKTM503). Sourced unbranded printed and embroidered short kurtis in bulk, created a custom lotus-and-kurti logo, individual poly-packaging, and Instagram storefront <strong>@revaf.ashion</strong>, achieving <strong>₹20,225 revenue</strong> across 45 cashless UPI transactions.
+            </p>
+
+            <div class="reva-highlights-grid">
+              <div class="reva-highlight-box">
+                <strong>STP Strategy</strong>
+                <span>Targeted 18–24 campus students at ₹300–₹500 impulse-buy pricing (modal price ₹300; 29/45 orders ≤ ₹350).</span>
+              </div>
+              <div class="reva-highlight-box">
+                <strong>Digital Presence</strong>
+                <span>Instagram @revaf.ashion (35 followers, 2 catalogue posts + thank-you story, 4 launch comments with 2 direct buyer asks).</span>
+              </div>
+            </div>
+
+            <div class="project-tags">
+              <span>STP Analysis</span>
+              <span>Competitor Mapping</span>
+              <span>Brand Identity</span>
+              <span>Instagram @revaf.ashion</span>
+              <span>100% UPI Sales</span>
+              <span>P&amp;L Execution</span>
+            </div>
+
+            <div class="project-actions-row">
+              <button type="button" class="btn-orange btn-sm" data-open-project="reva-brand">
+                View Full Report →
               </button>
+              <a
+                class="btn-dark-outline btn-sm"
+                href="certificates/REVA%20CA%20Report.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                CA Report PDF ↗
+              </a>
             </div>
-          </article>
-        </div>
+          </div>
+        </article>
       </div>
     </section>
 
     <!-- Certificates Section -->
-    <section class="section section-tinted" id="certificates">
+    <section class="section" id="certificates">
       <div class="container">
         <div class="section-head-row" data-reveal>
           <div>
-            <span class="section-kicker">02 / Credentials &amp; Certifications</span>
-            <h2 class="section-title">12 Verified Certificates &amp; Executive Training.</h2>
+            <span class="section-kicker">02 / Credentials &amp; Training</span>
+            <h2 class="section-title">28 Verified Certificates</h2>
           </div>
 
-          <div class="filter-pills" role="tablist" aria-label="Filter certificates by focus">
-            <button type="button" class="pill-btn active" data-cert-filter="all" role="tab" aria-selected="true">All (12)</button>
-            <button type="button" class="pill-btn" data-cert-filter="ai" role="tab" aria-selected="false">AI &amp; Prompting</button>
-            <button type="button" class="pill-btn" data-cert-filter="productivity" role="tab" aria-selected="false">Productivity &amp; Data</button>
-            <button type="button" class="pill-btn" data-cert-filter="strategy" role="tab" aria-selected="false">Strategy &amp; Design</button>
+          <div class="cert-controls">
+            <input
+              type="search"
+              id="cert-search"
+              class="cert-search-input"
+              placeholder="Search certificates (SQL, Tableau, EY, Python)..."
+              aria-label="Search certificates"
+            />
+            <div class="filter-pills" role="tablist" aria-label="Filter certificates by focus">
+              <button type="button" class="pill-btn active" data-cert-filter="all" role="tab" aria-selected="true">All (28)</button>
+              <button type="button" class="pill-btn" data-cert-filter="data" role="tab" aria-selected="false">Data &amp; BI (16)</button>
+              <button type="button" class="pill-btn" data-cert-filter="ai" role="tab" aria-selected="false">AI &amp; Prompting (6)</button>
+              <button type="button" class="pill-btn" data-cert-filter="strategy" role="tab" aria-selected="false">Strategy &amp; Ops (6)</button>
+            </div>
           </div>
         </div>
 
-        <div class="certs-grid" id="certs-grid">
-          <article class="cert-card" data-cert-category="ai" data-reveal>
-            <div class="cert-top">
-              <span class="cert-issuer-pill">Ernst &amp; Young Associates LLP</span>
-              <span class="cert-year">Nov 29, 2026</span>
-            </div>
-            <h3>Agentic AI eLearning Program</h3>
-            <p>
-              Completed 2-hour Ernst &amp; Young Associates LLP program exploring autonomous AI agent workflows, reasoning loops, and enterprise deployment.
-            </p>
-            <div class="cert-footer">
-              <span class="cert-id">No: QV5JRL9PE82TE</span>
-              <div class="cert-actions">
-                <a class="cert-pdf-link" href="certificates/Agentic%20AI-certificate.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                <button type="button" class="cert-open-btn" data-open-cert="agentic-ai">Details →</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="cert-card" data-cert-category="ai" data-reveal>
-            <div class="cert-top">
-              <span class="cert-issuer-pill cert-issuer-event">GRIFFIN &amp; ATLANTA</span>
-              <span class="cert-year">Sep 25–26, 2026</span>
-            </div>
-            <h3>PROMPT-A-THON 2026 Hackathon</h3>
-            <p>
-              Certificate of Participation for competing in PROMPT-A-THON 2026, organised by Student Organisation GRIFFIN in collaboration with ATLANTA.
-            </p>
-            <div class="cert-footer">
-              <span class="cert-id">ID: 74951283-BCAC…</span>
-              <div class="cert-actions">
-                <a class="cert-pdf-link" href="certificates/74951283-bcac-4615-b1e8-28132787510c.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                <button type="button" class="cert-open-btn" data-open-cert="prompt-a-thon">Details →</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="cert-card" data-cert-category="productivity" data-reveal>
-            <div class="cert-top">
-              <span class="cert-issuer-pill">Ernst &amp; Young Associates LLP</span>
-              <span class="cert-year">Nov 27, 2026</span>
-            </div>
-            <h3>AI In Spreadsheets eLearning Program</h3>
-            <p>
-              Completed 2-hour EY program applying generative AI to spreadsheet modeling, formula automation, scenario analysis, and tabular workflows.
-            </p>
-            <div class="cert-footer">
-              <span class="cert-id">No: 9LD6VFSVSNWIM</span>
-              <div class="cert-actions">
-                <a class="cert-pdf-link" href="certificates/AI%20in%20Spreadsheets%20-certificate%20(1).pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                <button type="button" class="cert-open-btn" data-open-cert="ai-spreadsheets">Details →</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="cert-card" data-cert-category="strategy" data-reveal>
-            <div class="cert-top">
-              <span class="cert-issuer-pill">Ernst &amp; Young Associates LLP</span>
-              <span class="cert-year">Nov 30, 2026</span>
-            </div>
-            <h3>Entrepreneurship &amp; Innovation eLearning</h3>
-            <p>
-              Completed 2-hour EY program covering venture ideation, business model innovation, value-proposition validation, and market execution.
-            </p>
-            <div class="cert-footer">
-              <span class="cert-id">No: VO7BLT76UITLK</span>
-              <div class="cert-actions">
-                <a class="cert-pdf-link" href="certificates/Entrepreneurship%20%26%20Innovation-certificate.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                <button type="button" class="cert-open-btn" data-open-cert="entrepreneurship">Details →</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="cert-card" data-cert-category="ai" data-reveal>
-            <div class="cert-top">
-              <span class="cert-issuer-pill">Ernst &amp; Young Associates LLP</span>
-              <span class="cert-year">Nov 27, 2026</span>
-            </div>
-            <h3>Prompt Engineering for Study and Work</h3>
-            <p>
-              Completed 2-hour EY program mastering structured prompting, role framing, iterative refinement, and applied workplace workflows.
-            </p>
-            <div class="cert-footer">
-              <span class="cert-id">No: ACE37NFOVTS7S</span>
-              <div class="cert-actions">
-                <a class="cert-pdf-link" href="certificates/Prompt%20Engineering%20for%20Study%20and%20Work-certificate%20(1).pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                <button type="button" class="cert-open-btn" data-open-cert="prompt-engineering">Details →</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="cert-card" data-cert-category="productivity" data-reveal>
-            <div class="cert-top">
-              <span class="cert-issuer-pill">Ernst &amp; Young Associates LLP</span>
-              <span class="cert-year">Nov 23, 2026</span>
-            </div>
-            <h3>AI for Productivity eLearning Program</h3>
-            <p>
-              Completed 2-hour EY program focused on accelerating research synthesis, executive communication, and daily workflow automation.
-            </p>
-            <div class="cert-footer">
-              <span class="cert-id">No: GRYR0O0CMZIJ9</span>
-              <div class="cert-actions">
-                <a class="cert-pdf-link" href="certificates/AI%20for%20Productivity%20-certificate%20(2).pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                <button type="button" class="cert-open-btn" data-open-cert="ai-productivity">Details →</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="cert-card" data-cert-category="strategy" data-reveal>
-            <div class="cert-top">
-              <span class="cert-issuer-pill">Ernst &amp; Young Associates LLP</span>
-              <span class="cert-year">Nov 29, 2026</span>
-            </div>
-            <h3>Design Thinking &amp; UX/UI Fundamentals</h3>
-            <p>
-              Completed 2-hour EY program covering human-centered problem framing, rapid prototyping, user journey mapping, and interface usability.
-            </p>
-            <div class="cert-footer">
-              <span class="cert-id">No: 548TGCXOTFS38</span>
-              <div class="cert-actions">
-                <a class="cert-pdf-link" href="certificates/Design%20Thinking%20%26%20UX_UI-certificate.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                <button type="button" class="cert-open-btn" data-open-cert="design-thinking">Details →</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="cert-card" data-cert-category="strategy" data-reveal>
-            <div class="cert-top">
-              <span class="cert-issuer-pill">Ernst &amp; Young Associates LLP</span>
-              <span class="cert-year">Nov 30, 2026</span>
-            </div>
-            <h3>Responsible AI and Ethics eLearning</h3>
-            <p>
-              Completed 2-hour EY program examining AI governance, algorithmic fairness, transparency, accountability, and enterprise risk guardrails.
-            </p>
-            <div class="cert-footer">
-              <span class="cert-id">No: XIKWCCN5WYJTD</span>
-              <div class="cert-actions">
-                <a class="cert-pdf-link" href="certificates/Responsible%20AI%20%26%20Ethics-certificate.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                <button type="button" class="cert-open-btn" data-open-cert="responsible-ai">Details →</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="cert-card" data-cert-category="ai" data-reveal>
-            <div class="cert-top">
-              <span class="cert-issuer-pill">Ernst &amp; Young Associates LLP</span>
-              <span class="cert-year">Nov 28, 2026</span>
-            </div>
-            <h3>AI Powered Cybersecurity eLearning</h3>
-            <p>
-              Completed 2-hour EY program on AI-driven threat detection, anomaly monitoring, defensive automation, and emerging security risks.
-            </p>
-            <div class="cert-footer">
-              <span class="cert-id">No: PU99PCZE1YUU4</span>
-              <div class="cert-actions">
-                <a class="cert-pdf-link" href="certificates/AI%20Powered%20Cybersecurity%20-certificate.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                <button type="button" class="cert-open-btn" data-open-cert="ai-cybersecurity">Details →</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="cert-card" data-cert-category="ai" data-reveal>
-            <div class="cert-top">
-              <span class="cert-issuer-pill">Ernst &amp; Young Associates LLP</span>
-              <span class="cert-year">Nov 28, 2026</span>
-            </div>
-            <h3>AI In Creativity eLearning Program</h3>
-            <p>
-              Completed 2-hour EY program exploring generative ideation, brand storytelling, visual concepting, and human-AI creative collaboration.
-            </p>
-            <div class="cert-footer">
-              <span class="cert-id">No: DL0N9BTP6MVGY</span>
-              <div class="cert-actions">
-                <a class="cert-pdf-link" href="certificates/AI%20Creativity%20-certificate.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                <button type="button" class="cert-open-btn" data-open-cert="ai-creativity">Details →</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="cert-card" data-cert-category="productivity" data-reveal>
-            <div class="cert-top">
-              <span class="cert-issuer-pill">Ernst &amp; Young Associates LLP</span>
-              <span class="cert-year">Nov 29, 2026</span>
-            </div>
-            <h3>Information &amp; Media Literacy</h3>
-            <p>
-              Completed 2-hour EY program strengthening source verification, critical media evaluation, bias detection, and evidence-based synthesis.
-            </p>
-            <div class="cert-footer">
-              <span class="cert-id">No: UNFTC89BWE5KD</span>
-              <div class="cert-actions">
-                <a class="cert-pdf-link" href="certificates/Information%20%26%20Media%20Literacy-certificate.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                <button type="button" class="cert-open-btn" data-open-cert="media-literacy">Details →</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="cert-card" data-cert-category="ai" data-reveal>
-            <div class="cert-top">
-              <span class="cert-issuer-pill">Ernst &amp; Young Associates LLP</span>
-              <span class="cert-year">Oct 07, 2026</span>
-            </div>
-            <h3>AI Literacy Essentials eLearning</h3>
-            <p>
-              Completed 2-hour EY foundational program covering core AI concepts, machine learning capabilities, limitations, and business applications.
-            </p>
-            <div class="cert-footer">
-              <span class="cert-id">No: FIMYAELVY52VS</span>
-              <div class="cert-actions">
-                <a class="cert-pdf-link" href="certificates/AI%20Literacy%20Essentials-certificate%20(1).pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                <button type="button" class="cert-open-btn" data-open-cert="ai-literacy">Details →</button>
-              </div>
-            </div>
-          </article>
-        </div>
+        <div class="certs-grid" id="certs-grid"></div>
+        <p class="cert-empty-state" id="cert-empty-state" hidden>No certificates matched your search. Try clearing the search box or switching filters.</p>
       </div>
     </section>
 
-    <!-- Vibrant Gradient Contact Banner -->
-    <section class="contact-banner" id="contact">
-      <div class="container contact-banner-grid">
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-grid">
         <div class="contact-copy" data-reveal>
-          <span class="contact-kicker">03 / Let’s Connect</span>
-          <h2>MBA ’28 candidate open to brand, marketing &amp; AI projects.</h2>
-          <p>
-            Currently pursuing MBA (Term 1, Module 2 · Class of 2028). Reach out for internships, campus brand collaborations, or project walkthroughs.
+          <span class="section-kicker">03 / Contact me</span>
+          <h2 class="section-title">Let’s build something impactful.</h2>
+          <p class="contact-desc">
+            Currently pursuing MBA (Term 1, Module 2 · Class of 2028 · Reg. No: 12610877). Open to internships, data analytics collaborations, and brand strategy projects.
           </p>
+
           <div class="contact-quick">
-            <a href="mailto:akshitrangra62@gmail.com">akshitrangra62@gmail.com</a>
-            <button type="button" class="btn-glass-ghost copy-email-btn" data-email="akshitrangra62@gmail.com">
-              Copy Email
-            </button>
-            <a
-              href="https://www.linkedin.com/in/akshit-rangra-6691113a4?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn-glass-ghost"
-            >
-              LinkedIn Profile ↗
-            </a>
+            <a href="mailto:akshitrangra62@gmail.com" class="contact-email-link">akshitrangra62@gmail.com</a>
+            <div class="contact-btn-pair">
+              <button type="button" class="btn-dark-outline btn-sm copy-email-btn" data-email="akshitrangra62@gmail.com">
+                Copy Email
+              </button>
+              <a
+                href="https://www.linkedin.com/in/akshit-rangra-6691113a4?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-orange btn-sm"
+              >
+                LinkedIn ↗
+              </a>
+            </div>
           </div>
         </div>
 
@@ -534,24 +346,24 @@
             </div>
             <div class="form-group">
               <label for="sender-email">Email</label>
-              <input type="email" id="sender-email" name="email" placeholder="jordan@firm.com" required />
+              <input type="email" id="sender-email" name="email" placeholder="jordan@company.com" required />
               <span class="field-error" id="error-email"></span>
             </div>
           </div>
           <div class="form-group">
             <label for="inquiry-topic">Topic</label>
             <select id="inquiry-topic" name="topic">
-              <option value="Internship / Full-Time Recruiting">Internship / Full-Time Recruiting</option>
-              <option value="Project Walkthrough / Coffee Chat">Project Walkthrough / Coffee Chat</option>
-              <option value="Advisory / Case Collaboration">Advisory / Case Collaboration</option>
+              <option value="Internship / Recruiting">Internship / Recruiting</option>
+              <option value="Analytics / Brand Project">Analytics / Brand Project</option>
+              <option value="Coffee Chat / Networking">Coffee Chat / Networking</option>
             </select>
           </div>
           <div class="form-group">
             <label for="sender-message">Message</label>
-            <textarea id="sender-message" name="message" rows="3" placeholder="Tell me about the role or project conversation..." required></textarea>
+            <textarea id="sender-message" name="message" rows="3" placeholder="Tell me about the opportunity or collaboration..." required></textarea>
             <span class="field-error" id="error-message"></span>
           </div>
-          <button type="submit" class="btn-submit">Send Message</button>
+          <button type="submit" class="btn-orange btn-full">Send Message</button>
           <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -560,15 +372,15 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© <span id="current-year">2026</span> Akshit Rangra · MBA Candidate Portfolio</p>
+      <p>© <span id="current-year">2026</span> Akshit Rangra · MBA Class of 2028</p>
       <div class="footer-links">
-        <a href="#top">Back to top</a>
-        <button type="button" class="footer-link-btn" id="footer-resume-btn">Print / View Resume</button>
+        <a href="#home">Back to top</a>
+        <button type="button" class="footer-link-btn" id="footer-resume-btn">View / Print CV</button>
       </div>
     </div>
   </footer>
 
-  <!-- Project / Certificate Detail Modal -->
+  <!-- Detail Modal -->
   <div class="modal-backdrop" id="detail-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
     <div class="modal-dialog">
       <div class="modal-header">
@@ -582,16 +394,16 @@
     </div>
   </div>
 
-  <!-- Resume Preview Modal -->
+  <!-- Resume / CV Preview Modal -->
   <div class="modal-backdrop" id="resume-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
     <div class="modal-dialog modal-dialog-lg">
       <div class="modal-header no-print">
         <div>
           <span class="modal-kicker">One-Page Executive CV</span>
-          <h2 id="resume-modal-title">Akshit Rangra — Resume</h2>
+          <h2 id="resume-modal-title">Akshit Rangra — CV</h2>
         </div>
         <div class="modal-header-actions">
-          <button type="button" class="btn-print" id="print-resume-btn">Print / Save PDF</button>
+          <button type="button" class="btn-orange btn-sm" id="print-resume-btn">Print / Save PDF</button>
           <button type="button" class="modal-close" id="resume-modal-close" aria-label="Close resume modal">✕</button>
         </div>
       </div>
@@ -611,6 +423,7 @@
             <strong>MBA Student (Class of 2028) — Term 1, Module 2</strong>
             <span>Section Q1P2647</span>
           </div>
+          <p class="resume-sub"><strong>LinkedIn Learning Certificates (16 Credentials, Sep–Dec 2026):</strong> Become a Data Analyst Learning Path (40h 33m), Tableau 2024.1 Essential Training, Power BI Essential Training, SQL: Data Reporting and Analysis, Complete Guide to R: Wrangling, Visualizing, and Modeling Data, Data Cleaning in Python Essential Training, Predictive Analytics Essential Training: Data Mining (IIBA® 2.00 CDUs), Learning Data Analytics (Part 1 &amp; Part 2), Learning Excel: Data Analysis, From Excel to SQL, Data Literacy in an AI World, Learning Data Visualization, Google Sheets Essential Training, Learning Office 2024, Non-Technical Skills of Effective Data Scientists</p>
           <p class="resume-sub"><strong>EY eLearning Certificates (Ernst &amp; Young Associates LLP, Oct–Nov 2026 · 22 Hours):</strong> Agentic AI (QV5JRL9PE82TE), AI In Spreadsheets (9LD6VFSVSNWIM), Prompt Engineering for Study and Work (ACE37NFOVTS7S), AI for Productivity (GRYR0O0CMZIJ9), Entrepreneurship &amp; Innovation (VO7BLT76UITLK), Design Thinking &amp; UX/UI Fundamentals (548TGCXOTFS38), Responsible AI and Ethics (XIKWCCN5WYJTD), AI Powered Cybersecurity (PU99PCZE1YUU4), AI In Creativity (DL0N9BTP6MVGY), Information &amp; Media Literacy (UNFTC89BWE5KD), AI Literacy Essentials (FIMYAELVY52VS)</p>
           <p class="resume-sub"><strong>Hackathon Credential:</strong> PROMPT-A-THON 2026 Certificate of Participation — GRIFFIN &amp; ATLANTA (Sep 25–26, 2026 · ID: 74951283-BCAC-4615-B1E8-28132787510C)</p>
         </div>
@@ -623,13 +436,13 @@
           </div>
           <ul>
             <li>Built and launched REVA, transforming unbranded short kurtis into a campus D2C brand with custom lotus-and-kurti identity, individual poly-packaging, and Instagram storefront (@revaf.ashion).</li>
-            <li>Generated ₹20,225 revenue (101.1% of ₹20,000 target) across 45 paid UPI orders and 56 kurtis sold at ₹361 average price (modal price ₹300; ₹200 packaging expenses; ₹20,025 profit; Peer Rating: 9/10).</li>
+            <li>Generated ₹20,225 revenue (101.1% of ₹20,000 target) across 45 paid UPI orders and 56 kurtis sold at ₹361 average price (modal price ₹300; ₹7,000 expenses; ₹13,225 net profit; 65.4% net margin; Peer Rating: 9/10).</li>
           </ul>
         </div>
 
         <div class="resume-section">
           <h4>CORE SKILLS</h4>
-          <p class="resume-sub"><strong>Marketing &amp; Strategy:</strong> STP Analysis, Brand Positioning, Competitor Benchmarking, Digital Storefront Launch, Pricing Strategy · <strong>AI &amp; Tools:</strong> Agentic AI, Prompt Engineering, AI in Spreadsheets, Design Thinking &amp; UX/UI, Responsible AI</p>
+          <p class="resume-sub"><strong>Data &amp; BI:</strong> Tableau, Microsoft Power BI, SQL, R, Python (Data Cleaning), Predictive Analytics (CRISP-DM), Microsoft Excel, Google Sheets · <strong>Marketing &amp; AI:</strong> STP Analysis, Brand Positioning, Agentic AI, Prompt Engineering, Design Thinking &amp; UX/UI, Responsible AI</p>
         </div>
       </div>
     </div>

@@ -2,85 +2,23 @@
   "use strict";
 
   // ---------------------------------------------------------------------------
-  // Hero Interactive Floating Showcase Slides
+  // Hero Auto-Slider (Role Headline & Caption)
   // ---------------------------------------------------------------------------
   const HERO_SLIDES = [
     {
-      word: "branding",
+      role: "Brand & Data Analyst",
       caption:
-        "Currently pursuing MBA (Class of 2028 · Term 1, Module 2) — launched REVA Kurtis & More (₹20,225 revenue across 45 UPI orders) alongside 12 verified AI & strategy credentials.",
-      left: { badge: "MKTM503 · REVA", figure: "₹20,225", caption: "101.1% Target", targetIndex: 1 },
-      right: { badge: "EY & HACKATHON", figure: "12", caption: "Verified Certs", targetIndex: 2 },
-      svg: `
-        <svg viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <linearGradient id="orbGrad1" x1="40" y1="30" x2="280" y2="290" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#4A2C2A"/>
-              <stop offset="0.52" stop-color="#9A3B5E"/>
-              <stop offset="1" stop-color="#F2DCD2"/>
-            </linearGradient>
-            <linearGradient id="ringGrad1" x1="60" y1="60" x2="260" y2="260" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#FFFFFF" stop-opacity="0.9"/>
-              <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.15"/>
-            </linearGradient>
-          </defs>
-          <g transform="rotate(-10 160 160)">
-            <rect x="52" y="52" width="216" height="216" rx="58" fill="url(#orbGrad1)"/>
-            <rect x="54" y="54" width="212" height="212" rx="56" stroke="url(#ringGrad1)" stroke-width="2.5"/>
-            <path d="M84 198L134 148L170 176L234 108" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.9"/>
-            <circle cx="234" cy="108" r="11" fill="#FFD166"/>
-            <path d="M86 116H154" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-opacity="0.45"/>
-            <path d="M86 134H132" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-opacity="0.3"/>
-          </g>
-        </svg>
-      `
+        "Currently pursuing MBA (Class of 2028 · Term 1, Module 2) — launched REVA Kurtis & More (₹20,225 revenue across 45 UPI orders) alongside 28 verified Data Analytics, BI & AI credentials."
     },
     {
-      word: "ai fluency",
+      role: "BI & SQL Specialist",
       caption:
-        "22 hours of verified Ernst & Young Associates LLP (EY) eLearning spanning Agentic AI, AI in Spreadsheets, Design Thinking, and Responsible AI.",
-      left: { badge: "EY PROGRAMS", figure: "11", caption: "22 Learning Hrs", targetIndex: 2 },
-      right: { badge: "REVA ORDERS", figure: "45", caption: "100% UPI Sales", targetIndex: 0 },
-      svg: `
-        <svg viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <linearGradient id="orbGrad2" x1="30" y1="40" x2="280" y2="280" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#1E1B4B"/>
-              <stop offset="0.55" stop-color="#5B21B6"/>
-              <stop offset="1" stop-color="#F472B6"/>
-            </linearGradient>
-          </defs>
-          <g transform="rotate(8 160 160)">
-            <circle cx="160" cy="160" r="116" fill="url(#orbGrad2)" stroke="rgba(255,255,255,0.55)" stroke-width="2.5"/>
-            <rect x="98" y="168" width="26" height="54" rx="8" fill="#FFFFFF" fill-opacity="0.72"/>
-            <rect x="147" y="132" width="26" height="90" rx="8" fill="#FFFFFF" fill-opacity="0.88"/>
-            <rect x="196" y="96" width="26" height="126" rx="8" fill="#FDE68A"/>
-          </g>
-        </svg>
-      `
+        "Completed LinkedIn Learning's Become a Data Analyst path (40h 33m) plus Tableau, Microsoft Power BI, SQL, R, Python Data Cleaning, Predictive Analytics & Excel."
     },
     {
-      word: "prompting",
+      role: "AI & Strategy Builder",
       caption:
-        "PROMPT-A-THON 2026 hackathon participant & Marketing Management (MKTM503) builder combining campus consumer insights with digital execution.",
-      left: { badge: "REVA", figure: "56", caption: "Kurtis Sold", targetIndex: 0 },
-      right: { badge: "CLASS OF", figure: "2028", caption: "Term 1 · Mod 2", targetIndex: 1 },
-      svg: `
-        <svg viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <linearGradient id="orbGrad3" x1="40" y1="30" x2="290" y2="280" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#7F1D3A"/>
-              <stop offset="0.55" stop-color="#DB2777"/>
-              <stop offset="1" stop-color="#FDBA74"/>
-            </linearGradient>
-          </defs>
-          <g transform="rotate(-6 160 160)">
-            <polygon points="160,36 270,100 270,220 160,284 50,220 50,100" fill="url(#orbGrad3)" stroke="rgba(255,255,255,0.65)" stroke-width="2.5"/>
-            <circle cx="160" cy="160" r="54" stroke="#FFFFFF" stroke-width="8" stroke-opacity="0.85"/>
-            <circle cx="160" cy="160" r="20" fill="#FFFFFF"/>
-          </g>
-        </svg>
-      `
+        "22 hours of verified Ernst & Young Associates LLP (EY) eLearning in Agentic AI, Prompt Engineering & Responsible AI plus PROMPT-A-THON 2026 hackathon experience."
     }
   ];
 
@@ -94,7 +32,7 @@
       kpis: [
         { value: "₹20,225", label: "Total Revenue (101.1% Target)" },
         { value: "45 / 56", label: "Paid UPI Orders / Kurtis Sold" },
-        { value: "₹20,025", label: "Profit (₹200 Recorded Cost)" }
+        { value: "₹13,225 (65.4%)", label: "Net Profit (₹7,000 Expenses)" }
       ],
       overview:
         "Continuous Assessment project (Reg. No. 12610877, Peer Rating 9/10) transforming unbranded daily-wear printed and embroidered short kurtis into a trusted campus-native brand — REVA ('Simple. Stylish. You.') — across ~8 weeks with teammates Ojaswani Singh, Mayank Singh, and Bharti Banbotra.",
@@ -105,12 +43,356 @@
         "Digital Presence (@revaf.ashion): Published 2 feed posts (six-design catalogue & 'Effortless. Elegant. Everyday.' collage) + customer unboxing thank-you story, reaching 35 followers and 4 launch comments (including 2 direct price/colour buyer asks)."
       ],
       outcome:
-        "Delivered 45 paid cashless UPI transactions (UTR-verified, zero cash sales) for 56 kurtis, averaging ₹361 per kurti (modal price ₹300 in 19 orders; 29/45 orders ≤ ₹350; largest bulk order ₹3,500 for 9 kurtis). Achieved ₹20,225 revenue (101.1% of the ₹20,000 target) and ₹20,025 profit after ₹200 packaging expenses (99.0% net margin on recorded expenses)."
+        "Delivered 45 paid cashless UPI transactions (UTR-verified, zero cash sales) for 56 kurtis, averaging ₹361 per kurti (modal price ₹300 in 19 orders; 29/45 orders ≤ ₹350; largest bulk order ₹3,500 for 9 kurtis). Achieved ₹20,225 revenue (101.1% of the ₹20,000 target), ₹7,000 total expenses, and ₹13,225 net profit (65.4% net profit margin).",
+      pdfUrl: "certificates/REVA%20CA%20Report.pdf"
     }
   };
 
-  const CERTIFICATES = {
-    "agentic-ai": {
+  const CERTIFICATES_LIST = [
+    {
+      id: "become-data-analyst",
+      category: "data",
+      issuer: "LinkedIn Learning",
+      issuerStyle: "linkedin",
+      date: "Dec 12, 2026",
+      shortId: "ID: 523f19b1…43db",
+      summary: "40h 33m Learning Path covering Tableau, Microsoft Power BI, and Microsoft Excel for end-to-end business data analysis.",
+      kicker: "LinkedIn Learning Path · Dec 12, 2026",
+      title: "Become a Data Analyst (Learning Path)",
+      kpis: [
+        { value: "LinkedIn", label: "Issuing Body" },
+        { value: "40h 33m", label: "Learning Path" },
+        { value: "Dec 12, 2026", label: "Completed" }
+      ],
+      overview:
+        "Learning Path completed by Akshit Rangra on Dec 12, 2026 at 06:20PM UTC (40 hours 33 minutes), signed by Shea Hanson, Head of Learning Content Strategy.",
+      skills: ["Tableau", "Microsoft Power BI", "Microsoft Excel"],
+      takeaway: "Certificate ID: 523f19b11670b1e9bac97fd6fc6b19e1e0f38adef04b16c852e7e514b9ef43db",
+      pdfUrl: "certificates/CertificateOfCompletion_Become%20a%20Data%20Analyst.pdf"
+    },
+    {
+      id: "tableau-2024",
+      category: "data",
+      issuer: "LinkedIn Learning",
+      issuerStyle: "linkedin",
+      date: "Dec 12, 2026",
+      shortId: "ID: 4e3dd5f3…add4",
+      summary: "4h 41m course covering interactive Tableau dashboards, calculated fields, visual storytelling, and business data analysis.",
+      kicker: "LinkedIn Learning · Dec 12, 2026",
+      title: "Tableau 2024.1: Essential Training",
+      kpis: [
+        { value: "LinkedIn", label: "Issuing Body" },
+        { value: "4h 41m", label: "Duration" },
+        { value: "Dec 12, 2026", label: "Completed" }
+      ],
+      overview:
+        "Course completed by Akshit Rangra on Dec 12, 2026 at 05:49PM UTC (4 hours 41 minutes).",
+      skills: ["Tableau", "Data Analysis"],
+      takeaway: "Certificate ID: 4e3dd5f3b8f23c3dc82ede4e932882a51a05a69c397e1865ee6f0c18d525add4",
+      pdfUrl: "certificates/CertificateOfCompletion_Tableau%202024.1%20Essential%20Training.pdf"
+    },
+    {
+      id: "power-bi",
+      category: "data",
+      issuer: "LinkedIn Learning",
+      issuerStyle: "linkedin",
+      date: "Dec 12, 2026",
+      shortId: "ID: c820dbb5…c0d0",
+      summary: "3h 34m course on Microsoft Power BI data modeling, Power Query transformations, DAX measures, and BI reporting.",
+      kicker: "LinkedIn Learning · Dec 12, 2026",
+      title: "Power BI Essential Training",
+      kpis: [
+        { value: "LinkedIn", label: "Issuing Body" },
+        { value: "3h 34m", label: "Duration" },
+        { value: "Dec 12, 2026", label: "Completed" }
+      ],
+      overview:
+        "Course completed by Akshit Rangra on Dec 12, 2026 at 05:30PM UTC (3 hours 34 minutes).",
+      skills: ["Business Intelligence (BI)", "Microsoft Power BI"],
+      takeaway: "Certificate ID: c820dbb548d5d508690aae9a621e944c6c10245da59a133ac1a3c6a28cf0c0d0",
+      pdfUrl: "certificates/CertificateOfCompletion_Power%20BI%20Essential%20Training.pdf"
+    },
+    {
+      id: "sql-reporting",
+      category: "data",
+      issuer: "LinkedIn Learning",
+      issuerStyle: "linkedin",
+      date: "Dec 12, 2026",
+      shortId: "ID: 527a8032…3574",
+      summary: "2h 35m course focused on writing analytical SQL queries, joins, aggregations, and business reporting pipelines.",
+      kicker: "LinkedIn Learning · Dec 12, 2026",
+      title: "SQL: Data Reporting and Analysis",
+      kpis: [
+        { value: "LinkedIn", label: "Issuing Body" },
+        { value: "2h 35m", label: "Duration" },
+        { value: "Dec 12, 2026", label: "Completed" }
+      ],
+      overview:
+        "Course completed by Akshit Rangra on Dec 12, 2026 at 06:20PM UTC (2 hours 35 minutes).",
+      skills: ["Data Analysis", "SQL"],
+      takeaway: "Certificate ID: 527a8032649eb94dd32bed08983f3eb90e3f4b0644f9a12d1112b01ce3b03574",
+      pdfUrl: "certificates/CertificateOfCompletion_SQL%20Data%20Reporting%20and%20Analysis.pdf"
+    },
+    {
+      id: "r-wrangling",
+      category: "data",
+      issuer: "LinkedIn Learning",
+      issuerStyle: "linkedin",
+      date: "Dec 12, 2026",
+      shortId: "ID: 9a3db48d…5152",
+      summary: "8h 15m deep dive into R programming for data wrangling, visualization, and statistical modeling.",
+      kicker: "LinkedIn Learning · Dec 12, 2026",
+      title: "Complete Guide to R: Wrangling, Visualizing, and Modeling Data",
+      kpis: [
+        { value: "LinkedIn", label: "Issuing Body" },
+        { value: "8h 15m", label: "Duration" },
+        { value: "Dec 12, 2026", label: "Completed" }
+      ],
+      overview:
+        "Course completed by Akshit Rangra on Dec 12, 2026 at 05:50PM UTC (8 hours 15 minutes).",
+      skills: ["R (Programming Language)", "Data Wrangling", "Data Modeling"],
+      takeaway: "Certificate ID: 9a3db48d943eb2d55ad88d516dd6c3af3fd3728db12784acc62cdec054235152",
+      pdfUrl: "certificates/CertificateOfCompletion_Complete_Guide_to_R_Wrangling_Visualizing.pdf"
+    },
+    {
+      id: "python-data-cleaning",
+      category: "data",
+      issuer: "LinkedIn Learning",
+      issuerStyle: "linkedin",
+      date: "Dec 12, 2026",
+      shortId: "ID: 4b631db6…0395",
+      summary: "1h essential training on handling missing values, deduplication, formatting, and preparing clean Python datasets.",
+      kicker: "LinkedIn Learning · Dec 12, 2026",
+      title: "Data Cleaning in Python Essential Training",
+      kpis: [
+        { value: "LinkedIn", label: "Issuing Body" },
+        { value: "1 Hour", label: "Duration" },
+        { value: "Dec 12, 2026", label: "Completed" }
+      ],
+      overview:
+        "Course completed by Akshit Rangra on Dec 12, 2026 at 06:18PM UTC (1 hour).",
+      skills: ["Python (Programming Language)", "Data Cleaning"],
+      takeaway: "Certificate ID: 4b631db6517e863f9b37fb534c94a91855197190ba3a9498fbe6346a331e0395",
+      pdfUrl: "certificates/CertificateOfCompletion_Data_Cleaning_in_Python_Essential_Training.pdf"
+    },
+    {
+      id: "learning-data-viz",
+      category: "data",
+      issuer: "LinkedIn Learning",
+      issuerStyle: "linkedin",
+      date: "Dec 12, 2026",
+      shortId: "ID: 74974429…bce7",
+      summary: "1h 51m course on chart selection, visual hierarchy, color restraint, and communicating analytical insights clearly.",
+      kicker: "LinkedIn Learning · Dec 12, 2026",
+      title: "Learning Data Visualization",
+      kpis: [
+        { value: "LinkedIn", label: "Issuing Body" },
+        { value: "1h 51m", label: "Duration" },
+        { value: "Dec 12, 2026", label: "Completed" }
+      ],
+      overview:
+        "Course completed by Akshit Rangra on Dec 12, 2026 at 05:38PM UTC (1 hour 51 minutes).",
+      skills: ["Data Visualization", "Data Science"],
+      takeaway: "Certificate ID: 74974429851de59a0d7d76a2eab956335a93052a0ef67b205f7039da907dbce7",
+      pdfUrl: "certificates/CertificateOfCompletion_Learning%20Data%20Visualization.pdf"
+    },
+    {
+      id: "data-analytics-1",
+      category: "data",
+      issuer: "LinkedIn Learning",
+      issuerStyle: "linkedin",
+      date: "Dec 07, 2026",
+      shortId: "ID: 900d499c…cca4",
+      summary: "3h 29m foundational analytics course covering data ecosystems, business problem framing, and analytical thinking.",
+      kicker: "LinkedIn Learning · Dec 07, 2026",
+      title: "Learning Data Analytics: 1 Foundations",
+      kpis: [
+        { value: "LinkedIn", label: "Issuing Body" },
+        { value: "3h 29m", label: "Duration" },
+        { value: "Dec 07, 2026", label: "Completed" }
+      ],
+      overview:
+        "Course completed by Akshit Rangra on Dec 07, 2026 at 05:30PM UTC (3 hours 29 minutes).",
+      skills: ["Data Analytics"],
+      takeaway: "Certificate ID: 900d499cca56792fa3181f9262211375dc7da35b52208c0e96bd4b95f37bcca4",
+      pdfUrl: "certificates/CertificateOfCompletion_Learning_Data_Analytics_1_Foundations.pdf"
+    },
+    {
+      id: "data-analytics-2",
+      category: "data",
+      issuer: "LinkedIn Learning",
+      issuerStyle: "linkedin",
+      date: "Dec 06, 2026",
+      shortId: "ID: 08327ed5…a7e0",
+      summary: "3h 22m follow-on analytics course applying structured querying, cleaning, and analytical reporting to real scenarios.",
+      kicker: "LinkedIn Learning · Dec 06, 2026",
+      title: "Learning Data Analytics Part 2: Extending and Applying Core Knowledge",
+      kpis: [
+        { value: "LinkedIn", label: "Issuing Body" },
+        { value: "3h 22m", label: "Duration" },
+        { value: "Dec 06, 2026", label: "Completed" }
+      ],
+      overview:
+        "Course completed by Akshit Rangra on Dec 06, 2026 at 06:32PM UTC (3 hours 22 minutes).",
+      skills: ["Data Analytics"],
+      takeaway: "Certificate ID: 08327ed5f17c60070954c03769503e495ef6776bfae0f75023a6a0b7cef7a7e0",
+      pdfUrl: "certificates/CertificateOfCompletion_Learning_Data_Analytics_Part_2_Extending.pdf"
+    },
+    {
+      id: "predictive-analytics",
+      category: "data",
+      issuer: "LinkedIn Learning · IIBA®",
+      issuerStyle: "linkedin",
+      date: "Dec 06, 2026",
+      shortId: "ID: 745c9c5d…b1a1",
+      summary: "IIBA® endorsed course (2.00 CDUs) covering CRISP-DM methodology, data mining, and predictive modeling workflows.",
+      kicker: "LinkedIn Learning · IIBA® Endorsed · Dec 06, 2026",
+      title: "Predictive Analytics Essential Training: Data Mining",
+      kpis: [
+        { value: "IIBA®", label: "2.00 CDUs" },
+        { value: "#189294", label: "Provider ID" },
+        { value: "Dec 06, 2026", label: "Completed" }
+      ],
+      overview:
+        "Course completed by Akshit Rangra on Dec 06, 2026 at 07:22PM UTC under International Institute of Business Analysis (IIBA®) Activity #2765 (2.00 Continuing Development Units).",
+      skills: ["CRISP-DM", "Data Mining", "Predictive Analytics"],
+      takeaway: "Certificate ID: 745c9c5dd809dad8c4bf66ff0ef74fa64703f06f4fa26055b8d7a2d1bc56b1a1",
+      pdfUrl: "certificates/CertificateOfCompletion_Predictive_Analytics_Essential_Training.pdf"
+    },
+    {
+      id: "excel-data-analysis",
+      category: "data",
+      issuer: "LinkedIn Learning",
+      issuerStyle: "linkedin",
+      date: "Dec 06, 2026",
+      shortId: "ID: 320da65c…3b5c",
+      summary: "3h 18m training on PivotTables, descriptive statistics, forecasting, and scenario analysis in Microsoft Excel.",
+      kicker: "LinkedIn Learning · Dec 06, 2026",
+      title: "Learning Excel: Data Analysis",
+      kpis: [
+        { value: "LinkedIn", label: "Issuing Body" },
+        { value: "3h 18m", label: "Duration" },
+        { value: "Dec 06, 2026", label: "Completed" }
+      ],
+      overview:
+        "Course completed by Akshit Rangra on Dec 06, 2026 at 04:49PM UTC (3 hours 18 minutes).",
+      skills: ["Data Analysis", "Microsoft Excel"],
+      takeaway: "Certificate ID: 320da65cd5bc0c846993b0d962a520e4be100b54c7929f5be9f170edb9293b5c",
+      pdfUrl: "certificates/CertificateOfCompletion_Learning%20Excel%20Data%20Analysis.pdf"
+    },
+    {
+      id: "data-literacy-ai",
+      category: "data",
+      issuer: "LinkedIn Learning",
+      issuerStyle: "linkedin",
+      date: "Dec 06, 2026",
+      shortId: "ID: a1919a24…284e",
+      summary: "5h 29m course exploring data distributions, descriptive statistics, and analytical workflows in an AI-enabled world.",
+      kicker: "LinkedIn Learning · Dec 06, 2026",
+      title: "Data Literacy: Exploring and Describing Data in an AI World",
+      kpis: [
+        { value: "LinkedIn", label: "Issuing Body" },
+        { value: "5h 29m", label: "Duration" },
+        { value: "Dec 06, 2026", label: "Completed" }
+      ],
+      overview:
+        "Course completed by Akshit Rangra on Dec 06, 2026 at 05:42AM UTC (5 hours 29 minutes).",
+      skills: ["Data Analysis", "Data Science", "AI for Data Professionals"],
+      takeaway: "Certificate ID: a1919a24931772a1ee8ea8d5b9a3ba2e7e54504dcedd5784ca48ba01b6a4284e",
+      pdfUrl: "certificates/CertificateOfCompletion_Data_Literacy_Exploring_and_Describing_Data.pdf"
+    },
+    {
+      id: "excel-to-sql",
+      category: "data",
+      issuer: "LinkedIn Learning",
+      issuerStyle: "linkedin",
+      date: "Dec 04, 2026",
+      shortId: "ID: 4b4400b7…5a72",
+      summary: "1h 24m bridge course translating spreadsheet lookups, filters, and pivots into relational SQL queries.",
+      kicker: "LinkedIn Learning · Dec 04, 2026",
+      title: "From Excel to SQL",
+      kpis: [
+        { value: "LinkedIn", label: "Issuing Body" },
+        { value: "1h 24m", label: "Duration" },
+        { value: "Dec 04, 2026", label: "Completed" }
+      ],
+      overview:
+        "Course completed by Akshit Rangra on Dec 04, 2026 at 04:45PM UTC (1 hour 24 minutes).",
+      skills: ["SQL", "Microsoft Excel"],
+      takeaway: "Certificate ID: 4b4400b741a3c1f563ca8eb47a0abc65a3e55284006ccee7ff0f186cf7435a72",
+      pdfUrl: "certificates/CertificateOfCompletion_From%20Excel%20to%20SQL.pdf"
+    },
+    {
+      id: "office-2024",
+      category: "data",
+      issuer: "LinkedIn Learning",
+      issuerStyle: "linkedin",
+      date: "Dec 04, 2026",
+      shortId: "ID: 2861912b…9935",
+      summary: "1h 52m productivity training across Word, Excel, PowerPoint, and Outlook in Microsoft Office 2024 / 365.",
+      kicker: "LinkedIn Learning · Dec 04, 2026",
+      title: "Learning Office 2024: Word, Excel, PowerPoint, and Outlook",
+      kpis: [
+        { value: "LinkedIn", label: "Issuing Body" },
+        { value: "1h 52m", label: "Duration" },
+        { value: "Dec 04, 2026", label: "Completed" }
+      ],
+      overview:
+        "Course completed by Akshit Rangra on Dec 04, 2026 at 06:08PM UTC (1 hour 52 minutes).",
+      skills: ["Microsoft Office", "Office 365"],
+      takeaway: "Certificate ID: 2861912b0cdd19d659c1584adb6c72c6f49e5472032b175a148002553a229935",
+      pdfUrl: "certificates/CertificateOfCompletion_Learning_Office_2024_Word_Excel_PowerPoint.pdf"
+    },
+    {
+      id: "nontech-data-scientists",
+      category: "data",
+      issuer: "LinkedIn Learning",
+      issuerStyle: "linkedin",
+      date: "Dec 04, 2026",
+      shortId: "ID: 157933b3…5cc1",
+      summary: "50m course on stakeholder alignment, business translation, and communication for analytical roles.",
+      kicker: "LinkedIn Learning · Dec 04, 2026",
+      title: "The Non-Technical Skills of Effective Data Scientists",
+      kpis: [
+        { value: "LinkedIn", label: "Issuing Body" },
+        { value: "50 mins", label: "Duration" },
+        { value: "Dec 04, 2026", label: "Completed" }
+      ],
+      overview:
+        "Course completed by Akshit Rangra on Dec 04, 2026 at 04:43PM UTC (50 minutes).",
+      skills: ["Data Science", "Soft Skills"],
+      takeaway: "Certificate ID: 157933b39ae4afe4e4975aa17f880f5b9c7820cb37261f642580f2158b0b5cc1",
+      pdfUrl: "certificates/CertificateOfCompletion_The_NonTechnical_Skills_of_Effective_Data.pdf"
+    },
+    {
+      id: "google-sheets",
+      category: "data",
+      issuer: "LinkedIn Learning",
+      issuerStyle: "linkedin",
+      date: "Sep 19, 2026",
+      shortId: "ID: 5273f814…1668",
+      summary: "2h 7m course covering collaborative spreadsheets, dynamic formulas, pivot tables, and chart automation in Google Sheets.",
+      kicker: "LinkedIn Learning · Sep 19, 2026",
+      title: "Google Sheets Essential Training",
+      kpis: [
+        { value: "LinkedIn", label: "Issuing Body" },
+        { value: "2h 7m", label: "Duration" },
+        { value: "Sep 19, 2026", label: "Completed" }
+      ],
+      overview:
+        "Course completed by Akshit Rangra on Sep 19, 2026 at 10:13AM UTC (2 hours 7 minutes).",
+      skills: ["Google Sheets"],
+      takeaway: "Certificate ID: 5273f81486cd90bb01da99058abab9e0dec070c2106a42e63ebc3f4ef70d1668",
+      pdfUrl: "certificates/CertificateOfCompletion_Google%20Sheets%20Essential%20Training.pdf"
+    },
+    {
+      id: "agentic-ai",
+      category: "ai",
+      issuer: "Ernst & Young Associates LLP",
+      issuerStyle: "ey",
+      date: "Nov 29, 2026",
+      shortId: "No: QV5JRL9PE82TE",
+      summary: "Completed 2-hour Ernst & Young Associates LLP program exploring autonomous AI agent workflows, reasoning loops, and enterprise deployment.",
       kicker: "EY eLearning Certificate · Nov 29, 2026",
       title: "Agentic AI eLearning Program",
       kpis: [
@@ -130,7 +412,14 @@
         "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: QV5JRL9PE82TE).",
       pdfUrl: "certificates/Agentic%20AI-certificate.pdf"
     },
-    "prompt-a-thon": {
+    {
+      id: "prompt-a-thon",
+      category: "ai",
+      issuer: "GRIFFIN & ATLANTA",
+      issuerStyle: "event",
+      date: "Sep 25–26, 2026",
+      shortId: "ID: 74951283-BCAC…",
+      summary: "Certificate of Participation for competing in PROMPT-A-THON 2026, organised by Student Organisation GRIFFIN in collaboration with ATLANTA.",
       kicker: "Hackathon Certificate · Sep 25–26, 2026",
       title: "PROMPT-A-THON 2026 — Certificate of Participation",
       kpis: [
@@ -151,47 +440,14 @@
       pdfUrl: "certificates/74951283-bcac-4615-b1e8-28132787510c.pdf",
       verifyUrl: "https://verification.givemycertificate.com/v/74951283-bcac-4615-b1e8-28132787510c"
     },
-    "ai-spreadsheets": {
-      kicker: "EY eLearning Certificate · Nov 27, 2026",
-      title: "AI In Spreadsheets eLearning Program",
-      kpis: [
-        { value: "EY LLP", label: "Verified By" },
-        { value: "9LD6VFSVSNWIM", label: "Certificate No" },
-        { value: "2 Hours", label: "Duration" }
-      ],
-      overview:
-        "Certificate of Completion awarded to Akshit Rangra by Ernst & Young Associates LLP on Friday, Nov 27, 2026 for successfully completing the AI In Spreadsheets eLearning program.",
-      skills: [
-        "AI-Assisted Formula Generation & Data Cleaning",
-        "Automated Financial & KPI Summary Tables",
-        "Scenario Analysis & Sensitivity Modeling Support",
-        "Auditability & Error Checking in AI Spreadsheets"
-      ],
-      takeaway:
-        "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: 9LD6VFSVSNWIM).",
-      pdfUrl: "certificates/AI%20in%20Spreadsheets%20-certificate%20(1).pdf"
-    },
-    entrepreneurship: {
-      kicker: "EY eLearning Certificate · Nov 30, 2026",
-      title: "Entrepreneurship & Innovation eLearning Program",
-      kpis: [
-        { value: "EY LLP", label: "Verified By" },
-        { value: "VO7BLT76UITLK", label: "Certificate No" },
-        { value: "2 Hours", label: "Duration" }
-      ],
-      overview:
-        "Certificate of Completion awarded to Akshit Rangra by Ernst & Young Associates LLP on Monday, Nov 30, 2026 for successfully completing the Entrepreneurship & Innovation eLearning program.",
-      skills: [
-        "Opportunity Identification & Venture Framing",
-        "Business Model Canvas & Value Proposition Design",
-        "Customer Discovery & Go-to-Market Experimentation",
-        "Innovation Strategy & Scalable Execution"
-      ],
-      takeaway:
-        "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: VO7BLT76UITLK).",
-      pdfUrl: "certificates/Entrepreneurship%20%26%20Innovation-certificate.pdf"
-    },
-    "prompt-engineering": {
+    {
+      id: "prompt-engineering",
+      category: "ai",
+      issuer: "Ernst & Young Associates LLP",
+      issuerStyle: "ey",
+      date: "Nov 27, 2026",
+      shortId: "No: ACE37NFOVTS7S",
+      summary: "Completed 2-hour EY program mastering structured prompting, role framing, iterative refinement, and applied workplace workflows.",
       kicker: "EY eLearning Certificate · Nov 27, 2026",
       title: "Prompt Engineering for Study and Work eLearning",
       kpis: [
@@ -211,67 +467,14 @@
         "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: ACE37NFOVTS7S).",
       pdfUrl: "certificates/Prompt%20Engineering%20for%20Study%20and%20Work-certificate%20(1).pdf"
     },
-    "ai-productivity": {
-      kicker: "EY eLearning Certificate · Nov 23, 2026",
-      title: "AI for Productivity eLearning Program",
-      kpis: [
-        { value: "EY LLP", label: "Verified By" },
-        { value: "GRYR0O0CMZIJ9", label: "Certificate No" },
-        { value: "2 Hours", label: "Duration" }
-      ],
-      overview:
-        "Certificate of Completion awarded to Akshit Rangra by Ernst & Young Associates LLP on Monday, Nov 23, 2026 for successfully completing the AI for Productivity eLearning program.",
-      skills: [
-        "Workflow Acceleration Across Docs, Decks & Notes",
-        "Meeting Summarization & Action-Item Extraction",
-        "Structured Analytical Drafting with AI Copilots",
-        "Time-Saving Operational Playbooks"
-      ],
-      takeaway:
-        "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: GRYR0O0CMZIJ9).",
-      pdfUrl: "certificates/AI%20for%20Productivity%20-certificate%20(2).pdf"
-    },
-    "design-thinking": {
-      kicker: "EY eLearning Certificate · Nov 29, 2026",
-      title: "Design Thinking & UX/UI Fundamentals eLearning",
-      kpis: [
-        { value: "EY LLP", label: "Verified By" },
-        { value: "548TGCXOTFS38", label: "Certificate No" },
-        { value: "2 Hours", label: "Duration" }
-      ],
-      overview:
-        "Certificate of Completion awarded to Akshit Rangra by Ernst & Young Associates LLP on Sunday, Nov 29, 2026 for successfully completing the Design Thinking & UX/UI Fundamentals eLearning program.",
-      skills: [
-        "Empathize, Define, Ideate, Prototype & Test Framework",
-        "User Journey Mapping & Friction Diagnostics",
-        "Wireframing & Information Hierarchy Principles",
-        "Usability Testing & Product Iteration"
-      ],
-      takeaway:
-        "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: 548TGCXOTFS38).",
-      pdfUrl: "certificates/Design%20Thinking%20%26%20UX_UI-certificate.pdf"
-    },
-    "responsible-ai": {
-      kicker: "EY eLearning Certificate · Nov 30, 2026",
-      title: "Responsible AI and Ethics eLearning Program",
-      kpis: [
-        { value: "EY LLP", label: "Verified By" },
-        { value: "XIKWCCN5WYJTD", label: "Certificate No" },
-        { value: "2 Hours", label: "Duration" }
-      ],
-      overview:
-        "Certificate of Completion awarded to Akshit Rangra by Ernst & Young Associates LLP on Monday, Nov 30, 2026 for successfully completing the Responsible AI and Ethics eLearning program.",
-      skills: [
-        "AI Fairness, Bias Mitigation & Explainability",
-        "Data Privacy, Consent & Regulatory Compliance",
-        "Enterprise AI Governance & Accountability Frameworks",
-        "Ethical Risk Assessment in Product Deployment"
-      ],
-      takeaway:
-        "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: XIKWCCN5WYJTD).",
-      pdfUrl: "certificates/Responsible%20AI%20%26%20Ethics-certificate.pdf"
-    },
-    "ai-cybersecurity": {
+    {
+      id: "ai-cybersecurity",
+      category: "ai",
+      issuer: "Ernst & Young Associates LLP",
+      issuerStyle: "ey",
+      date: "Nov 28, 2026",
+      shortId: "No: PU99PCZE1YUU4",
+      summary: "Completed 2-hour EY program on AI-driven threat detection, anomaly monitoring, defensive automation, and emerging security risks.",
       kicker: "EY eLearning Certificate · Nov 28, 2026",
       title: "AI Powered Cybersecurity eLearning Program",
       kpis: [
@@ -291,7 +494,14 @@
         "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: PU99PCZE1YUU4).",
       pdfUrl: "certificates/AI%20Powered%20Cybersecurity%20-certificate.pdf"
     },
-    "ai-creativity": {
+    {
+      id: "ai-creativity",
+      category: "ai",
+      issuer: "Ernst & Young Associates LLP",
+      issuerStyle: "ey",
+      date: "Nov 28, 2026",
+      shortId: "No: DL0N9BTP6MVGY",
+      summary: "Completed 2-hour EY program exploring generative ideation, brand storytelling, visual concepting, and human-AI creative collaboration.",
       kicker: "EY eLearning Certificate · Nov 28, 2026",
       title: "AI In Creativity eLearning Program",
       kpis: [
@@ -311,27 +521,14 @@
         "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: DL0N9BTP6MVGY).",
       pdfUrl: "certificates/AI%20Creativity%20-certificate.pdf"
     },
-    "media-literacy": {
-      kicker: "EY eLearning Certificate · Nov 29, 2026",
-      title: "Information & Media Literacy eLearning Program",
-      kpis: [
-        { value: "EY LLP", label: "Verified By" },
-        { value: "UNFTC89BWE5KD", label: "Certificate No" },
-        { value: "2 Hours", label: "Duration" }
-      ],
-      overview:
-        "Certificate of Completion awarded to Akshit Rangra by Ernst & Young Associates LLP on Sunday, Nov 29, 2026 for successfully completing the Information & Media Literacy eLearning program.",
-      skills: [
-        "Source Credibility & Fact-Checking Methodologies",
-        "Evaluating Synthetic Media & Misinformation Signals",
-        "Algorithmic Curation & Confirmation Bias Awareness",
-        "Evidence-Based Decision Communication"
-      ],
-      takeaway:
-        "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: UNFTC89BWE5KD).",
-      pdfUrl: "certificates/Information%20%26%20Media%20Literacy-certificate.pdf"
-    },
-    "ai-literacy": {
+    {
+      id: "ai-literacy",
+      category: "ai",
+      issuer: "Ernst & Young Associates LLP",
+      issuerStyle: "ey",
+      date: "Oct 07, 2026",
+      shortId: "No: FIMYAELVY52VS",
+      summary: "Completed 2-hour EY foundational program covering core AI concepts, machine learning capabilities, limitations, and business applications.",
       kicker: "EY eLearning Certificate · Oct 07, 2026",
       title: "AI Literacy Essentials eLearning Program",
       kpis: [
@@ -350,8 +547,172 @@
       takeaway:
         "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: FIMYAELVY52VS).",
       pdfUrl: "certificates/AI%20Literacy%20Essentials-certificate%20(1).pdf"
+    },
+    {
+      id: "entrepreneurship",
+      category: "strategy",
+      issuer: "Ernst & Young Associates LLP",
+      issuerStyle: "ey",
+      date: "Nov 30, 2026",
+      shortId: "No: VO7BLT76UITLK",
+      summary: "Completed 2-hour EY program covering venture ideation, business model innovation, value-proposition validation, and market execution.",
+      kicker: "EY eLearning Certificate · Nov 30, 2026",
+      title: "Entrepreneurship & Innovation eLearning Program",
+      kpis: [
+        { value: "EY LLP", label: "Verified By" },
+        { value: "VO7BLT76UITLK", label: "Certificate No" },
+        { value: "2 Hours", label: "Duration" }
+      ],
+      overview:
+        "Certificate of Completion awarded to Akshit Rangra by Ernst & Young Associates LLP on Monday, Nov 30, 2026 for successfully completing the Entrepreneurship & Innovation eLearning program.",
+      skills: [
+        "Opportunity Identification & Venture Framing",
+        "Business Model Canvas & Value Proposition Design",
+        "Customer Discovery & Go-to-Market Experimentation",
+        "Innovation Strategy & Scalable Execution"
+      ],
+      takeaway:
+        "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: VO7BLT76UITLK).",
+      pdfUrl: "certificates/Entrepreneurship%20%26%20Innovation-certificate.pdf"
+    },
+    {
+      id: "design-thinking",
+      category: "strategy",
+      issuer: "Ernst & Young Associates LLP",
+      issuerStyle: "ey",
+      date: "Nov 29, 2026",
+      shortId: "No: 548TGCXOTFS38",
+      summary: "Completed 2-hour EY program covering human-centered problem framing, rapid prototyping, user journey mapping, and interface usability.",
+      kicker: "EY eLearning Certificate · Nov 29, 2026",
+      title: "Design Thinking & UX/UI Fundamentals eLearning",
+      kpis: [
+        { value: "EY LLP", label: "Verified By" },
+        { value: "548TGCXOTFS38", label: "Certificate No" },
+        { value: "2 Hours", label: "Duration" }
+      ],
+      overview:
+        "Certificate of Completion awarded to Akshit Rangra by Ernst & Young Associates LLP on Sunday, Nov 29, 2026 for successfully completing the Design Thinking & UX/UI Fundamentals eLearning program.",
+      skills: [
+        "Empathize, Define, Ideate, Prototype & Test Framework",
+        "User Journey Mapping & Friction Diagnostics",
+        "Wireframing & Information Hierarchy Principles",
+        "Usability Testing & Product Iteration"
+      ],
+      takeaway:
+        "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: 548TGCXOTFS38).",
+      pdfUrl: "certificates/Design%20Thinking%20%26%20UX_UI-certificate.pdf"
+    },
+    {
+      id: "responsible-ai",
+      category: "strategy",
+      issuer: "Ernst & Young Associates LLP",
+      issuerStyle: "ey",
+      date: "Nov 30, 2026",
+      shortId: "No: XIKWCCN5WYJTD",
+      summary: "Completed 2-hour EY program examining AI governance, algorithmic fairness, transparency, accountability, and enterprise risk guardrails.",
+      kicker: "EY eLearning Certificate · Nov 30, 2026",
+      title: "Responsible AI and Ethics eLearning Program",
+      kpis: [
+        { value: "EY LLP", label: "Verified By" },
+        { value: "XIKWCCN5WYJTD", label: "Certificate No" },
+        { value: "2 Hours", label: "Duration" }
+      ],
+      overview:
+        "Certificate of Completion awarded to Akshit Rangra by Ernst & Young Associates LLP on Monday, Nov 30, 2026 for successfully completing the Responsible AI and Ethics eLearning program.",
+      skills: [
+        "AI Fairness, Bias Mitigation & Explainability",
+        "Data Privacy, Consent & Regulatory Compliance",
+        "Enterprise AI Governance & Accountability Frameworks",
+        "Ethical Risk Assessment in Product Deployment"
+      ],
+      takeaway:
+        "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: XIKWCCN5WYJTD).",
+      pdfUrl: "certificates/Responsible%20AI%20%26%20Ethics-certificate.pdf"
+    },
+    {
+      id: "ai-spreadsheets",
+      category: "strategy",
+      issuer: "Ernst & Young Associates LLP",
+      issuerStyle: "ey",
+      date: "Nov 27, 2026",
+      shortId: "No: 9LD6VFSVSNWIM",
+      summary: "Completed 2-hour EY program applying generative AI to spreadsheet modeling, formula automation, scenario analysis, and tabular workflows.",
+      kicker: "EY eLearning Certificate · Nov 27, 2026",
+      title: "AI In Spreadsheets eLearning Program",
+      kpis: [
+        { value: "EY LLP", label: "Verified By" },
+        { value: "9LD6VFSVSNWIM", label: "Certificate No" },
+        { value: "2 Hours", label: "Duration" }
+      ],
+      overview:
+        "Certificate of Completion awarded to Akshit Rangra by Ernst & Young Associates LLP on Friday, Nov 27, 2026 for successfully completing the AI In Spreadsheets eLearning program.",
+      skills: [
+        "AI-Assisted Formula Generation & Data Cleaning",
+        "Automated Financial & KPI Summary Tables",
+        "Scenario Analysis & Sensitivity Modeling Support",
+        "Auditability & Error Checking in AI Spreadsheets"
+      ],
+      takeaway:
+        "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: 9LD6VFSVSNWIM).",
+      pdfUrl: "certificates/AI%20in%20Spreadsheets%20-certificate%20(1).pdf"
+    },
+    {
+      id: "ai-productivity",
+      category: "strategy",
+      issuer: "Ernst & Young Associates LLP",
+      issuerStyle: "ey",
+      date: "Nov 23, 2026",
+      shortId: "No: GRYR0O0CMZIJ9",
+      summary: "Completed 2-hour EY program focused on accelerating research synthesis, executive communication, and daily workflow automation.",
+      kicker: "EY eLearning Certificate · Nov 23, 2026",
+      title: "AI for Productivity eLearning Program",
+      kpis: [
+        { value: "EY LLP", label: "Verified By" },
+        { value: "GRYR0O0CMZIJ9", label: "Certificate No" },
+        { value: "2 Hours", label: "Duration" }
+      ],
+      overview:
+        "Certificate of Completion awarded to Akshit Rangra by Ernst & Young Associates LLP on Monday, Nov 23, 2026 for successfully completing the AI for Productivity eLearning program.",
+      skills: [
+        "Workflow Acceleration Across Docs, Decks & Notes",
+        "Meeting Summarization & Action-Item Extraction",
+        "Structured Analytical Drafting with AI Copilots",
+        "Time-Saving Operational Playbooks"
+      ],
+      takeaway:
+        "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: GRYR0O0CMZIJ9).",
+      pdfUrl: "certificates/AI%20for%20Productivity%20-certificate%20(2).pdf"
+    },
+    {
+      id: "media-literacy",
+      category: "strategy",
+      issuer: "Ernst & Young Associates LLP",
+      issuerStyle: "ey",
+      date: "Nov 29, 2026",
+      shortId: "No: UNFTC89BWE5KD",
+      summary: "Completed 2-hour EY program strengthening source verification, critical media evaluation, bias detection, and evidence-based synthesis.",
+      kicker: "EY eLearning Certificate · Nov 29, 2026",
+      title: "Information & Media Literacy eLearning Program",
+      kpis: [
+        { value: "EY LLP", label: "Verified By" },
+        { value: "UNFTC89BWE5KD", label: "Certificate No" },
+        { value: "2 Hours", label: "Duration" }
+      ],
+      overview:
+        "Certificate of Completion awarded to Akshit Rangra by Ernst & Young Associates LLP on Sunday, Nov 29, 2026 for successfully completing the Information & Media Literacy eLearning program.",
+      skills: [
+        "Source Credibility & Fact-Checking Methodologies",
+        "Evaluating Synthetic Media & Misinformation Signals",
+        "Algorithmic Curation & Confirmation Bias Awareness",
+        "Evidence-Based Decision Communication"
+      ],
+      takeaway:
+        "Verified and confirmed by Ernst & Young Associates LLP (Certificate No: UNFTC89BWE5KD).",
+      pdfUrl: "certificates/Information%20%26%20Media%20Literacy-certificate.pdf"
     }
-  };
+  ];
+
+  const CERTIFICATES = Object.fromEntries(CERTIFICATES_LIST.map((c) => [c.id, c]));
 
   // ---------------------------------------------------------------------------
   // DOM Helpers
@@ -405,52 +766,16 @@
   sections.forEach((sec) => spyObserver.observe(sec));
 
   // ---------------------------------------------------------------------------
-  // Gradient Palette Switcher (Coral / Cobalt / Plum)
+  // Hero Auto-Slider (Role Headline & Caption)
   // ---------------------------------------------------------------------------
-  const paletteBtns = $$("[data-set-palette]");
-  const savedPalette = localStorage.getItem("mba-lookbook-palette") || "coral";
-
-  const applyPalette = (palette) => {
-    document.documentElement.setAttribute("data-palette", palette);
-    paletteBtns.forEach((btn) => {
-      btn.classList.toggle("active", btn.dataset.setPalette === palette);
-    });
-    localStorage.setItem("mba-lookbook-palette", palette);
-  };
-
-  applyPalette(savedPalette);
-  paletteBtns.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      if (btn.dataset.setPalette) applyPalette(btn.dataset.setPalette);
-    });
-  });
-
-  // ---------------------------------------------------------------------------
-  // Hero Interactive & Auto-Sliding Showcase + Mouse Parallax
-  // ---------------------------------------------------------------------------
-  const heroShowcase = $(".hero-showcase");
-  const centerpieceVisual = $("#centerpiece-visual");
-  const heroWord = $("#hero-giant-word");
+  const heroSection = $(".hero");
+  const heroRoleWord = $("#hero-role-word");
   const heroCaption = $("#hero-caption-text");
-  const stageLeftBtn = $("#stage-left-btn");
-  const stageRightBtn = $("#stage-right-btn");
-  const stageDots = $$(".stage-dot");
-  const showcaseStage = $("#showcase-stage");
+  const roleDots = $$(".role-dot");
 
-  const AUTO_SLIDE_MS = 3800;
+  const AUTO_SLIDE_MS = 4000;
   let currentSlideIndex = 0;
   let autoSlideTimer = null;
-
-  const updateSideCard = (btn, data) => {
-    if (!btn) return;
-    const badge = btn.querySelector(".obj-badge");
-    const figure = btn.querySelector(".obj-figure");
-    const caption = btn.querySelector(".obj-caption");
-    if (badge) badge.textContent = data.badge;
-    if (figure) figure.textContent = data.figure;
-    if (caption) caption.textContent = data.caption;
-    btn.dataset.targetSlide = String(data.targetIndex);
-  };
 
   const renderHeroSlide = (index, animate = true) => {
     const normalizedIndex = ((index % HERO_SLIDES.length) + HERO_SLIDES.length) % HERO_SLIDES.length;
@@ -458,47 +783,21 @@
     const slide = HERO_SLIDES[normalizedIndex];
     if (!slide) return;
 
-    const applyContent = () => {
-      if (heroWord) heroWord.textContent = slide.word;
-      if (centerpieceVisual) centerpieceVisual.innerHTML = slide.svg;
-      if (heroCaption) heroCaption.textContent = slide.caption;
-      updateSideCard(stageLeftBtn, slide.left);
-      updateSideCard(stageRightBtn, slide.right);
-    };
-
     if (!animate) {
-      applyContent();
+      if (heroRoleWord) heroRoleWord.textContent = slide.role;
+      if (heroCaption) heroCaption.textContent = slide.caption;
     } else {
-      if (heroWord) {
-        heroWord.style.opacity = "0";
-        heroWord.style.transform = "translate(-50%, -44%)";
-      }
-      if (centerpieceVisual) {
-        centerpieceVisual.style.opacity = "0";
-        centerpieceVisual.style.transform = "scale(0.92)";
-      }
+      heroRoleWord?.classList.add("is-fading");
       heroCaption?.classList.add("is-fading");
-      stageLeftBtn?.classList.add("is-fading");
-      stageRightBtn?.classList.add("is-fading");
-
       setTimeout(() => {
-        applyContent();
-        if (heroWord) {
-          heroWord.style.opacity = "1";
-          heroWord.style.transform = "translate(-50%, -50%)";
-        }
-        if (centerpieceVisual) {
-          centerpieceVisual.style.opacity = "1";
-          centerpieceVisual.style.transform = "scale(1)";
-        }
+        if (heroRoleWord) heroRoleWord.textContent = slide.role;
+        if (heroCaption) heroCaption.textContent = slide.caption;
+        heroRoleWord?.classList.remove("is-fading");
         heroCaption?.classList.remove("is-fading");
-        stageLeftBtn?.classList.remove("is-fading");
-        stageRightBtn?.classList.remove("is-fading");
-      }, 170);
+      }, 180);
     }
 
-    // Restart dot progress animation cleanly
-    stageDots.forEach((dot, idx) => {
+    roleDots.forEach((dot, idx) => {
       dot.classList.remove("active");
       if (idx === normalizedIndex) {
         void dot.offsetWidth;
@@ -512,13 +811,13 @@
       clearInterval(autoSlideTimer);
       autoSlideTimer = null;
     }
-    heroShowcase?.classList.add("is-paused");
+    heroSection?.classList.add("is-paused");
   };
 
   const startAutoSlide = () => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     stopAutoSlide();
-    heroShowcase?.classList.remove("is-paused");
+    heroSection?.classList.remove("is-paused");
     autoSlideTimer = setInterval(() => {
       renderHeroSlide(currentSlideIndex + 1, true);
     }, AUTO_SLIDE_MS);
@@ -527,13 +826,11 @@
   renderHeroSlide(0, false);
   startAutoSlide();
 
-  heroShowcase?.addEventListener("mouseenter", stopAutoSlide);
-  heroShowcase?.addEventListener("mouseleave", startAutoSlide);
-  heroShowcase?.addEventListener("focusin", stopAutoSlide);
-  heroShowcase?.addEventListener("focusout", (e) => {
-    if (!heroShowcase.contains(e.relatedTarget)) {
-      startAutoSlide();
-    }
+  heroSection?.addEventListener("mouseenter", stopAutoSlide);
+  heroSection?.addEventListener("mouseleave", startAutoSlide);
+  heroSection?.addEventListener("focusin", stopAutoSlide);
+  heroSection?.addEventListener("focusout", (e) => {
+    if (!heroSection.contains(e.relatedTarget)) startAutoSlide();
   });
 
   document.addEventListener("visibilitychange", () => {
@@ -541,40 +838,12 @@
     else startAutoSlide();
   });
 
-  stageLeftBtn?.addEventListener("click", () => {
-    const next = parseInt(stageLeftBtn.dataset.targetSlide || "1", 10);
-    renderHeroSlide(next, true);
-    startAutoSlide();
-  });
-
-  stageRightBtn?.addEventListener("click", () => {
-    const next = parseInt(stageRightBtn.dataset.targetSlide || "2", 10);
-    renderHeroSlide(next, true);
-    startAutoSlide();
-  });
-
-  stageDots.forEach((dot) => {
+  roleDots.forEach((dot) => {
     dot.addEventListener("click", () => {
       const idx = parseInt(dot.dataset.slideIndex || "0", 10);
       renderHeroSlide(idx, true);
       startAutoSlide();
     });
-  });
-
-  showcaseStage?.addEventListener("mousemove", (e) => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const rect = showcaseStage.getBoundingClientRect();
-    const x = (e.clientX - rect.left) / rect.width - 0.5;
-    const y = (e.clientY - rect.top) / rect.height - 0.5;
-    if (centerpieceVisual) {
-      centerpieceVisual.style.transform = `translate(${x * 14}px, ${y * 10}px)`;
-    }
-  });
-
-  showcaseStage?.addEventListener("mouseleave", () => {
-    if (centerpieceVisual) {
-      centerpieceVisual.style.transform = "translate(0, 0)";
-    }
   });
 
   // ---------------------------------------------------------------------------
@@ -601,12 +870,17 @@
     const duration = 900;
     const start = performance.now();
 
+    const formatVal = (val) => {
+      if (decimals === 0) return Math.round(val).toLocaleString("en-IN");
+      return val.toFixed(decimals);
+    };
+
     const step = (now) => {
       const progress = Math.min((now - start) / duration, 1);
       const eased = 1 - Math.pow(1 - progress, 3);
-      el.textContent = `${prefix}${(target * eased).toFixed(decimals)}${suffix}`;
+      el.textContent = `${prefix}${formatVal(target * eased)}${suffix}`;
       if (progress < 1) requestAnimationFrame(step);
-      else el.textContent = `${prefix}${target.toFixed(decimals)}${suffix}`;
+      else el.textContent = `${prefix}${formatVal(target)}${suffix}`;
     };
     requestAnimationFrame(step);
   };
@@ -625,38 +899,116 @@
   $$("[data-count]").forEach((el) => counterObserver.observe(el));
 
   // ---------------------------------------------------------------------------
-  // Filters: Projects & Certificates
+  // Dynamic Certificate Grid + Search & Category Filtering
   // ---------------------------------------------------------------------------
-  const projectFilterBtns = $$("[data-project-filter]");
-  const projectCards = $$("#projects-grid .project-card");
-
-  projectFilterBtns.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const filter = btn.dataset.projectFilter;
-      projectFilterBtns.forEach((b) => {
-        b.classList.toggle("active", b === btn);
-        b.setAttribute("aria-selected", String(b === btn));
-      });
-      projectCards.forEach((card) => {
-        card.classList.toggle("is-hidden", !(filter === "all" || card.dataset.category === filter));
-      });
-    });
-  });
-
+  const certsGridEl = $("#certs-grid");
+  const certEmptyState = $("#cert-empty-state");
+  const certSearchInput = $("#cert-search");
   const certFilterBtns = $$("[data-cert-filter]");
-  const certCards = $$("#certs-grid .cert-card");
+  let activeCertFilter = "all";
+  let activeCertSearch = "";
+
+  const openCertModalById = (id) => {
+    const data = id ? CERTIFICATES[id] : null;
+    if (!data || !modalKicker || !modalTitle || !modalBody) return;
+
+    modalKicker.textContent = data.kicker;
+    modalTitle.textContent = data.title;
+    modalBody.innerHTML = `
+      <div class="modal-kpi-strip">
+        ${data.kpis
+          .map(
+            (kpi) => `
+          <div>
+            <strong>${kpi.value}</strong>
+            <span>${kpi.label}</span>
+          </div>`
+          )
+          .join("")}
+      </div>
+      <h4>Credential Overview</h4>
+      <p>${data.overview}</p>
+      <h4>Core Competencies Covered</h4>
+      <ul>
+        ${data.skills.map((skill) => `<li>${skill}</li>`).join("")}
+      </ul>
+      <h4>Verification Record</h4>
+      <p>${data.takeaway}</p>
+      <div class="modal-cert-actions">
+        ${data.pdfUrl ? `<a class="modal-action-btn" href="${data.pdfUrl}" target="_blank" rel="noopener noreferrer">View Certificate PDF ↗</a>` : ""}
+        ${data.verifyUrl ? `<a class="modal-action-btn modal-action-btn-secondary" href="${data.verifyUrl}" target="_blank" rel="noopener noreferrer">Official Verification Link ↗</a>` : ""}
+      </div>
+    `;
+    openModal(detailModal);
+  };
+
+  const renderCertificatesGrid = () => {
+    if (!certsGridEl) return;
+    const query = activeCertSearch.trim().toLowerCase();
+    const filtered = CERTIFICATES_LIST.filter((cert) => {
+      const matchesCat = activeCertFilter === "all" || cert.category === activeCertFilter;
+      if (!matchesCat) return false;
+      if (!query) return true;
+      const haystack = `${cert.title} ${cert.issuer} ${cert.summary} ${cert.skills.join(" ")} ${cert.shortId}`.toLowerCase();
+      return haystack.includes(query);
+    });
+
+    certsGridEl.innerHTML = filtered
+      .map((cert) => {
+        const issuerCls =
+          cert.issuerStyle === "linkedin"
+            ? "cert-issuer-pill cert-issuer-linkedin"
+            : cert.issuerStyle === "event"
+              ? "cert-issuer-pill cert-issuer-event"
+              : "cert-issuer-pill";
+        return `
+          <article class="cert-card revealed" data-cert-category="${cert.category}">
+            <div class="cert-top">
+              <span class="${issuerCls}">${cert.issuer}</span>
+              <span class="cert-year">${cert.date}</span>
+            </div>
+            <h3>${cert.title}</h3>
+            <p>${cert.summary}</p>
+            <div class="cert-footer">
+              <span class="cert-id">${cert.shortId}</span>
+              <div class="cert-actions">
+                <a class="cert-pdf-link" href="${cert.pdfUrl}" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                <button type="button" class="cert-open-btn" data-open-cert="${cert.id}">Details →</button>
+              </div>
+            </div>
+          </article>
+        `;
+      })
+      .join("");
+
+    if (certEmptyState) {
+      certEmptyState.hidden = filtered.length > 0;
+    }
+  };
+
+  renderCertificatesGrid();
+
+  certsGridEl?.addEventListener("click", (e) => {
+    const btn = e.target instanceof Element ? e.target.closest("[data-open-cert]") : null;
+    if (btn instanceof HTMLElement && btn.dataset.openCert) {
+      openCertModalById(btn.dataset.openCert);
+    }
+  });
 
   certFilterBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
-      const filter = btn.dataset.certFilter;
+      activeCertFilter = btn.dataset.certFilter || "all";
       certFilterBtns.forEach((b) => {
         b.classList.toggle("active", b === btn);
         b.setAttribute("aria-selected", String(b === btn));
       });
-      certCards.forEach((card) => {
-        card.classList.toggle("is-hidden", !(filter === "all" || card.dataset.certCategory === filter));
-      });
+      renderCertificatesGrid();
     });
+  });
+
+  certSearchInput?.addEventListener("input", (e) => {
+    activeCertSearch = e.target instanceof HTMLInputElement ? e.target.value : "";
+    renderCertificatesGrid();
   });
 
   // ---------------------------------------------------------------------------
@@ -718,43 +1070,7 @@
         </ul>
         <h4>Measured Outcome</h4>
         <p>${data.outcome}</p>
-      `;
-      openModal(detailModal);
-    });
-  });
-
-  $$("[data-open-cert]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const id = btn.dataset.openCert;
-      const data = id ? CERTIFICATES[id] : null;
-      if (!data || !modalKicker || !modalTitle || !modalBody) return;
-
-      modalKicker.textContent = data.kicker;
-      modalTitle.textContent = data.title;
-      modalBody.innerHTML = `
-        <div class="modal-kpi-strip">
-          ${data.kpis
-            .map(
-              (kpi) => `
-            <div>
-              <strong>${kpi.value}</strong>
-              <span>${kpi.label}</span>
-            </div>`
-            )
-            .join("")}
-        </div>
-        <h4>Credential Overview</h4>
-        <p>${data.overview}</p>
-        <h4>Core Competencies Covered</h4>
-        <ul>
-          ${data.skills.map((skill) => `<li>${skill}</li>`).join("")}
-        </ul>
-        <h4>Verification Record</h4>
-        <p>${data.takeaway}</p>
-        <div class="modal-cert-actions">
-          ${data.pdfUrl ? `<a class="modal-action-btn" href="${data.pdfUrl}" target="_blank" rel="noopener noreferrer">View Certificate PDF ↗</a>` : ""}
-          ${data.verifyUrl ? `<a class="modal-action-btn modal-action-btn-secondary" href="${data.verifyUrl}" target="_blank" rel="noopener noreferrer">Official Verification Link ↗</a>` : ""}
-        </div>
+        ${data.pdfUrl ? `<div class="modal-cert-actions"><a class="modal-action-btn" href="${data.pdfUrl}" target="_blank" rel="noopener noreferrer">Open CA Report PDF ↗</a></div>` : ""}
       `;
       openModal(detailModal);
     });
